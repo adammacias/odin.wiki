@@ -16,7 +16,7 @@ Para produção utilize:
 
     sass/  
     style.scss (arquivo para desenvolvimento)  
-    _base.scss (base com as variáveis que geral todos os estilos do tema)  
+    _base.scss (base com as variáveis que gera todos os estilos do tema)  
     source/  
         _functions.scss (funções para o sass)  
         _global.scss (arquivo com estilos padrões)  
