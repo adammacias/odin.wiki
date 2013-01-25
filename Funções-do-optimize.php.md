@@ -49,6 +49,10 @@ Estes estilos já estão presentes no `style.css` compilado ou dentro do arquivo
 
 Remove o `rel="category tag"` e adiciona `rel="nofollow"` nos links de categorias do `the_category()` e widgets.
 
+`rel="category tag"` não passa nas validações do W3C e por isso foi removido.
+
 #### `odin_modify_tag_rel` ####
 
 Remove o `rel="tag"` e adiciona `rel="nofollow"` nos links de tags do `the_tag()` e widgets.
+
+`rel="tag"` não passa nas validações do W3C e por isso foi removido.
