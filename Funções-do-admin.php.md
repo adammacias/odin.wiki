@@ -17,7 +17,7 @@ Exemplo: 2013 - Site de Testes.
 
 Esta função adiciona uma folha de estilos na tela de login.  
 Você pode personalizar o login com ela.  
-Já vem pronto css para alterar o logo (o logo customizado deve ser colocado dentro de inc/images/ no lugar de logo-login.png).
+Já vem pronto css para alterar o logo (o logo customizado deve ser colocado dentro de `inc/images/` no lugar de `logo-login.png`).
 
 #### `odin_admin_logo_url()` ####
 
