@@ -6,6 +6,10 @@ Gera um título amigavel para SEO.
 
 Esta função é usada no `<title>` dentro da sessão `<head>` no arquivo `header.php`
 
+Na homepage deixa o título como: `Nome do site | Descrição`  
+Nos demais é exibido por exemplo como: `Nome do post | Nome do site`
+Também insere o número da página atual como por exemplo: `Nome da sessão | Nome do site | Página N`
+
 #### `odin_head_cleanup()` ####
 
 Limpa a sessão `<head>` do WordPress.
