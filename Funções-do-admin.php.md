@@ -29,7 +29,7 @@ Troca o title do logo no login pelo nome do site.
 
 #### `odin_admin_remove_dashboard_widgets()` ####
 
-Limpa os Widgets do Dashboard.
+Limpa os widgets do dashboard.
 
 Por padrão é removido os widgets:
 
@@ -39,4 +39,4 @@ Por padrão é removido os widgets:
 * Blog do WordPress;
 * Outras notícias do WordPress;
 * Rascunhos recentes;
-* Yoast WordPress Seo
+* Yoast WordPress Seo.
