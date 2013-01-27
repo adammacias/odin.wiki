@@ -4,7 +4,7 @@ Para facilitar a criação de Post Type criamos uma classe para auxiliar a const
 
     require_once get_template_directory() . '/inc/classes/class-post-type.php';
 
-Desta instanciar a classe para criar os Post Types:
+Devemos instanciar a classe para criar os Post Types:
 
     $video = new Odin_Post_Type(
         'Video', // Nome (Singular) do Post Type novo.
