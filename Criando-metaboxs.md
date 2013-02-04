@@ -1,16 +1,26 @@
-!Preciso terminar de documentar isso depois!
+Criar [Metaboxs](http://codex.wordpress.org/Function_Reference/add_meta_box) é bem simples com o Odin.
 
-Exemplo de metaboxs:
+É necessário chamar a classe em seu `functions.php` para que seja possível criar os Metaboxs:
 
-    $videos_metabox = new Odin_Metabox( 'test', 'Teste' );
+    require_once get_template_directory() . '/inc/classes/class-metabox.php';
+
+Devemos instanciar a classe para criar o Metaboxs:
+
+    $videos_metabox = new Odin_Metabox(
+        'videos', // Slug/ID do Metabox.
+        'Videos Configurações' // Nome do Metabox.
+    );
+
+Depois basta configurar os campos do Metaboxs da seguinte forma:
+
     $videos_metabox->set_fields(
         array(
             array(
-                'id' => 'test_text',
-                'name' => 'Test Text',
-                'description' => 'Descrição do campo de text',
-                'type' => 'text',
-                'default' => 'Valor padrão opcional'
+                'id' => 'test_text', // ID do campo (obrigatório)
+                'name' => 'Test Text', // Nome (obrigatório)
+                'description' => 'Descrição do campo de text', // Descrição (opcional)
+                'type' => 'text', // Tipo de campo (obrigatório)
+                'default' => 'Valor padrão opcional' // Valor padrão (opcional)
             ),
             array(
                 'id' => 'test_textarea',
@@ -77,10 +87,31 @@ Exemplo de metaboxs:
         )
     );
 
-Exemplo do Hook para adicionar campos personalizados:
+Estão disponíveis por padrão os tipos de campos: `text`, `textarea`, `checkbox`, `select`, `radio`, `image`, `editor`, `upload` e `color`.
 
+Para adicionar campos personalizados é necessário usar o hook `odin_metabox_SLUG`. O "SLUG" deve ser o ID do metabox.
+
+Exemplo de como funciona o hook:
+
+    /**
+     * Exemplo de campo personalizado no Odin.
+     *
+     * @param  string $type    Nome do tipo de campo.
+     * @param  string $id      ID do campo.
+     * @param  string $current Valor salvo
+     * @param  string $options Opções (opcional)
+     *
+     * @return string          HTML do campo.
+     */
     function odin_custom_metabox_fields( $type, $id, $current, $options ) {
-        // Custom fields.
+        // Exemplo HTML5 email:
+        if ( 'email' == $type ) {
+            echo sprintf( '<input type="email" id="%1$s" name="%1$s" value="%2$s" />', $id, esc_attr( $current ) );
+        }
     }
 
-    add_action( 'odin_metabox_test', 'odin_custom_metabox_fields', 1, 4 );
+    // Observe como deve ser o hook para o metabox com id "videos":
+    add_action( 'odin_metabox_videos', 'odin_custom_metabox_fields', 1, 4 );
+    // "1" marca a prioridade do Metaboxs e o valor "4" a quantidade de argumentos do metaboxs.
+    // Observe que pegamos 4 argumentos: $type, $id, $current e $options.
+
