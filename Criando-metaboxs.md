@@ -1,6 +1,6 @@
-Criar [Metaboxs](http://codex.wordpress.org/Function_Reference/add_meta_box) é bem simples com o Odin.
+Criar [Metaboxs](http://codex.wordpress.org/Function_Reference/add_meta_box) no Odin é uma tarefa bem simples.
 
-É necessário chamar a classe em seu `functions.php` para que seja possível criar os Metaboxs:
+Você deve chamar a classe em seu `functions.php` para que seja possível criar os Metaboxs:
 
     require_once get_template_directory() . '/inc/classes/class-metabox.php';
 
