@@ -15,7 +15,6 @@ Basta incluir ela no `functions.php` do tema da seguinte forma:
             array(
                 'id' => 'odin_general', // ID da aba e nome do banco de dados para as opções.
                 'title' => __( 'Configura&ccedil;&otilde;es', 'odin' ), // Título da aba.
-                'validate' => false // Higieniza ou não (false) as opções antes de salvar.
             ),
             array(
                 'id' => 'odin_adsense',
