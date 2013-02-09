@@ -14,11 +14,12 @@ Basta incluir ela no `functions.php` do tema da seguinte forma:
         array(
             array(
                 'id' => 'odin_general', // ID da aba e nome do banco de dados para as opções.
-                'title' => __( 'Configura&ccedil;&otilde;es', '_base' ), // Título da aba.
+                'title' => __( 'Configura&ccedil;&otilde;es', 'odin' ), // Título da aba.
+                'validate' => false // Higieniza ou não (false) as opções antes de salvar.
             ),
             array(
                 'id' => 'odin_adsense',
-                'title' => __( 'Adsense', '_base' )
+                'title' => __( 'Adsense', 'odin' )
             )
         )
     );
@@ -29,46 +30,46 @@ Basta incluir ela no `functions.php` do tema da seguinte forma:
         array(
             'general_section' => array(
                 'tab'   => 'odin_general',
-                'title' => __( 'Section Example', '_base' ),
+                'title' => __( 'Section Example', 'odin' ),
                 'options' => array(
                     array(
                         'id' => 'html',
-                        'label' => __( '', '_base' ),
+                        'label' => __( '', 'odin' ),
                         'type' => 'html',
-                        'description' => __( 'HTML Example', '_base' ),
+                        'description' => __( 'HTML Example', 'odin' ),
                     ),
                     array(
                         'id' => 'text',
-                        'label' => __( 'Text Example', '_base' ),
+                        'label' => __( 'Text Example', 'odin' ),
                         'type' => 'text',
                         'default' => 'Default text',
-                        'description' => __( 'Descrition Example', '_base' )
+                        'description' => __( 'Descrition Example', 'odin' )
                     ),
                     array(
                         'id' => 'textarea',
-                        'label' => __( 'Textarea Example', '_base' ),
+                        'label' => __( 'Textarea Example', 'odin' ),
                         'type' => 'textarea',
                         'default' => 'Default text',
-                        'description' => __( 'Descrition Example', '_base' )
+                        'description' => __( 'Descrition Example', 'odin' )
                     ),
                     array(
                         'id' => 'editor',
-                        'label' => __( 'Editor example', '_base' ),
+                        'label' => __( 'Editor example', 'odin' ),
                         'type' => 'editor',
                         'default' => 'Default text',
-                        'description' => __( 'Descrition Example', '_base' )
+                        'description' => __( 'Descrition Example', 'odin' )
                     ),
                     array(
                         'id' => 'checkbox',
-                        'label' => __( 'Checkbox example', '_base' ),
+                        'label' => __( 'Checkbox example', 'odin' ),
                         'type' => 'checkbox',
-                        'description' => __( 'Descrition Example', '_base' )
+                        'description' => __( 'Descrition Example', 'odin' )
                     ),
                     array(
                         'id' => 'multicheckbox',
-                        'label' => __( 'Multicheckbox Example', '_base' ),
+                        'label' => __( 'Multicheckbox Example', 'odin' ),
                         'type' => 'multicheckbox',
-                        'description' => __( 'Descrition Example', '_base' ),
+                        'description' => __( 'Descrition Example', 'odin' ),
                         'options' => array(
                             'one' => 'One',
                             'two' => 'Two',
@@ -78,9 +79,9 @@ Basta incluir ela no `functions.php` do tema da seguinte forma:
                     ),
                     array(
                         'id' => 'radio',
-                        'label' => __( 'Radio example', '_base' ),
+                        'label' => __( 'Radio example', 'odin' ),
                         'type' => 'radio',
-                        'description' => __( 'Descrition Example', '_base' ),
+                        'description' => __( 'Descrition Example', 'odin' ),
                         'options' => array(
                             'one' => 'One',
                             'two' => 'Two',
@@ -91,9 +92,9 @@ Basta incluir ela no `functions.php` do tema da seguinte forma:
                     ),
                     array(
                         'id' => 'select',
-                        'label' => __( 'Select Example', '_base' ),
+                        'label' => __( 'Select Example', 'odin' ),
                         'type' => 'select',
-                        'description' => __( 'Descrition Example', '_base' ),
+                        'description' => __( 'Descrition Example', 'odin' ),
                         'options' => array(
                             'one' => 'One',
                             'two' => 'Two',
@@ -104,56 +105,56 @@ Basta incluir ela no `functions.php` do tema da seguinte forma:
                     ),
                     array(
                         'id' => 'color',
-                        'label' => __( 'Color Example', '_base' ),
+                        'label' => __( 'Color Example', 'odin' ),
                         'type' => 'color',
                         'default' => '#ffffff',
-                        'description' => __( 'Descrition Example', '_base' )
+                        'description' => __( 'Descrition Example', 'odin' )
                     ),
                     array(
                         'id' => 'upload',
-                        'label' => __( 'Upload Example', '_base' ),
+                        'label' => __( 'Upload Example', 'odin' ),
                         'type' => 'upload',
-                        'description' => __( 'Descrition Example', '_base' )
+                        'description' => __( 'Descrition Example', 'odin' )
                     ),
                 )
             ),
             'adsense_section_primary' => array(
                 'tab'   => 'odin_adsense',
-                'title' => __( 'Section 01 Example', '_base' ),
+                'title' => __( 'Section 01 Example', 'odin' ),
                 'options' => array(
                     array(
                         'id' => 'text01',
-                        'label' => __( 'Text 01 Example', '_base' ),
+                        'label' => __( 'Text 01 Example', 'odin' ),
                         'type' => 'text',
                         'default' => 'Default text',
-                        'description' => __( 'Descrition Example', '_base' )
+                        'description' => __( 'Descrition Example', 'odin' )
                     ),
                     array(
                         'id' => 'textarea01',
-                        'label' => __( 'Textarea 01 Example', '_base' ),
+                        'label' => __( 'Textarea 01 Example', 'odin' ),
                         'type' => 'textarea',
                         'default' => 'Default text',
-                        'description' => __( 'Descrition Example', '_base' )
+                        'description' => __( 'Descrition Example', 'odin' )
                     )
                 )
             ),
             'sessao_teste_legal' => array(
                 'tab'   => 'odin_adsense',
-                'title' => __( 'Section 02 Example', '_base' ),
+                'title' => __( 'Section 02 Example', 'odin' ),
                 'options' => array(
                     array(
                         'id' => 'text02',
-                        'label' => __( 'Text 02 Example', '_base' ),
+                        'label' => __( 'Text 02 Example', 'odin' ),
                         'type' => 'text',
                         'default' => 'Default text',
-                        'description' => __( 'Descrition Example', '_base' )
+                        'description' => __( 'Descrition Example', 'odin' )
                     ),
                     array(
                         'id' => 'textarea02',
-                        'label' => __( 'Textarea 02 Example', '_base' ),
+                        'label' => __( 'Textarea 02 Example', 'odin' ),
                         'type' => 'textarea',
                         'default' => 'Default text',
-                        'description' => __( 'Descrition Example', '_base' )
+                        'description' => __( 'Descrition Example', 'odin' )
                     )
                 )
             )
