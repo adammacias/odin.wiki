@@ -2,7 +2,7 @@ Criar [Metaboxs](http://codex.wordpress.org/Function_Reference/add_meta_box) no 
 
 Você deve chamar a classe em seu `functions.php` para que seja possível criar os Metaboxs:
 
-    require_once get_template_directory() . '/inc/classes/class-metabox.php';
+    require_once get_template_directory() . '/core/classes/class-metabox.php';
 
 Devemos instanciar a classe para criar o Metaboxs:
 

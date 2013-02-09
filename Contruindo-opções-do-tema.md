@@ -2,7 +2,7 @@ Para construir **Opções do Tema** é necessário usar a classe `Odin_Theme_Opt
 
 Basta incluir ela no `functions.php` do tema da seguinte forma:
 
-    require_once get_template_directory() . '/core/classes/class-theme-options.php';
+    require_once get_template_directory() . '/inc/classes/class-theme-options.php';
 
 #### Criando uma página de Opções do Tema: ####
 
