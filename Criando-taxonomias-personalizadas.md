@@ -2,7 +2,7 @@ Para facilitar a criação de Taxonomias criamos uma classe para auxiliar a cons
 
 É necessário chamar ela no `functions.php` da seguinte forma:
 
-    require_once get_template_directory() . '/inc/classes/class-taxonomy.php';
+    require_once get_template_directory() . '/core/classes/class-taxonomy.php';
 
 Devemos instanciar a classe para criar as Taxonomias:
 
