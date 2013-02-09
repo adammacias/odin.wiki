@@ -115,12 +115,6 @@ Basta incluir ela no `functions.php` do tema da seguinte forma:
                         'type' => 'upload',
                         'description' => __( 'Descrition Example', 'odin' )
                     ),
-                    array(
-                        'id' => 'image',
-                        'label' => __( 'Image Example', 'odin' ),
-                        'type' => 'image',
-                        'description' => __( 'Descrition Example', 'odin' )
-                    )
                 )
             ),
             'adsense_section_primary' => array(
