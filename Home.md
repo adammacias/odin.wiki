@@ -40,4 +40,7 @@ TODO: Escrever explicação de como enviar Pull Requests.
 
 ## Copyright e Licença ##
 
-O Odin é disponibilizado pela licença GPLv2
+Copyright 2013 - Grupo WordPress Brasil.
+
+O código PHP esta licenciado sob a Licença [GPLv2](http://www.gnu.org/licenses/gpl-2.0.txt).  
+Todos os arquivos CSS, SCSS, JS, imagens e outros não incluindo arquivos PHP estão licenciados como como [MIT](http://opensource.org/licenses/MIT) ou pela licença especificada dentro de seus arquivos.
