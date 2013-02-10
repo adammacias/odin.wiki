@@ -21,6 +21,7 @@ Bem vindos ao Odin, um tema base desenvolvido pelo [Grupo Wordpress Brasil](http
 * [ColorBox](http://www.jacklmoore.com/colorbox)
 * [PhotoSwipe](http://www.photoswipe.com/)
 * [Lazy Load](http://www.appelsiini.net/projects/lazyload)
+* [jQuery Validation](https://github.com/jzaefferer/jquery-validation)
 
 ## Instalação ##
 
