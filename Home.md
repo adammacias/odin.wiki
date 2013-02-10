@@ -1,11 +1,9 @@
 # Odin Theme Base
-* Url do Tema: https://github.com/wpbrasil/odin-grid-system
-* Grupo Wordpress Brasil: https://www.facebook.com/groups/wordpress.brasil
-
-***
+* [Url do Tema] (https://github.com/wpbrasil/odin-grid-system)
+* [Grupo Wordpress Brasil](https://www.facebook.com/groups/wordpress.brasil)
 
 ## Descrição do Projeto
-Bem vindos ao Odin, um tema base desenvolvido pelo grupo Wordpress Brasil, para auxiliar no desenvolvimento ágil de temas para Wordpress.  
+Bem vindos ao Odin, um tema base desenvolvido pelo [Grupo Wordpress Brasil](https://www.facebook.com/groups/wordpress.brasil), para auxiliar no desenvolvimento ágil de temas para Wordpress.  
 
 ***
 
