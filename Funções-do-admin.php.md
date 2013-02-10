@@ -1,4 +1,4 @@
-Este arquivo pode ser encontrado em `core/admin.php`.
+Este arquivo pode ser encontrado em `inc/admin.php`.
 
 #### `odin_admin_css()` ####
 
