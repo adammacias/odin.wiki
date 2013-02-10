@@ -1,6 +1,6 @@
 # Odin Base Theme #
 
-* [Url do Tema] (https://github.com/wpbrasil/odin-grid-system)
+* [Url do Tema](https://github.com/wpbrasil/odin-grid-system)
 * [Grupo Wordpress Brasil](https://www.facebook.com/groups/wordpress.brasil)
 
 ## Descrição do Projeto ##
@@ -30,7 +30,7 @@ Envie a pasta "odin" para a pasta de temas padrão do Wordpress `wp-content/them
 
 ## Informe Bugs e Sugestões ##
 
-O Odin é um projeto Open Source. Qualquer um pode (e deveria) ajudar a melhorá-lo.
+O Odin é um projeto **Open Source**. Qualquer um pode (e deveria) ajudar a melhorá-lo.
 
 Reporte bugs ou faça sugestões utilizando o [Issues/Fórum do Projeto](https://github.com/wpbrasil/odin/issues)
 
