@@ -7,7 +7,11 @@
 
 Bem vindos ao Odin, um tema base desenvolvido pelo [Grupo Wordpress Brasil](https://www.facebook.com/groups/wordpress.brasil), para auxiliar no desenvolvimento ágil de temas para Wordpress.  
 
-## Features ##
+## Instalação ##
+
+Envie a pasta "odin" para a pasta de temas padrão do Wordpress `wp-content/themes` ou simplesmente envie o arquivo zipado utilizando o instalador de temas do Wordpress.
+
+## Referências ##
 
 * [HTML5shiv](https://github.com/aFarkas/html5shiv)
 * [matchMedia() polyfill](https://github.com/paulirish/matchMedia.js/)
@@ -22,14 +26,7 @@ Bem vindos ao Odin, um tema base desenvolvido pelo [Grupo Wordpress Brasil](http
 * [PhotoSwipe](http://www.photoswipe.com/)
 * [Lazy Load](http://www.appelsiini.net/projects/lazyload)
 * [jQuery Validation](https://github.com/jzaefferer/jquery-validation)
-
-## Instalação ##
-
-Envie a pasta "odin" para a pasta de temas padrão do Wordpress `wp-content/themes` ou simplesmente envie o arquivo zipado utilizando o instalador de temas do Wordpress.
-
-## Referências ##
-
-TODO: Adicionar elas.
+* [Odin Grid System](https://github.com/wpbrasil/odin-grid-system)
 
 ## Informe Bugs e Sugestões ##
 
