@@ -36,9 +36,9 @@ Reporte bugs ou faça sugestões utilizando o [Issues/Fórum do Projeto](https:/
 
 ## Contribua com o Projeto ##
 
-Você pode contribuir com o projeto por meio de Pull Requests. Talvez não esteja familiarizado, porém, é mais simples do que parece! 
+Para contribuir basta clicar no botão **Fork**, criar um *Branch*, arrumar o código e enviar um **Pull Request**.
 
-TODO: Escrever explicação de como enviar Pull Requests.
+Mais detalhes de como contribuir e enviar Pull Requests em [GitHub Collaborating](https://help.github.com/categories/63/articles).
 
 ## Copyright e Licença ##
 
