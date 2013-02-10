@@ -40,6 +40,8 @@ Para contribuir basta clicar no botão **Fork**, criar um *Branch*, arrumar o c�
 
 Mais detalhes de como contribuir e enviar Pull Requests em [GitHub Collaborating](https://help.github.com/categories/63/articles).
 
+[Como colaborar com projetos opensource com GitHub](http://www.youtube.com/watch?v=H3olaBo83As)
+
 ## Copyright e Licença ##
 
 Copyright 2013 - Grupo WordPress Brasil.
