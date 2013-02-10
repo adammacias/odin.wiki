@@ -9,14 +9,18 @@ Bem vindos ao Odin, um tema base desenvolvido pelo [Grupo Wordpress Brasil](http
 
 ## Features ##
 
-* HTML5shiv
-* matchMedia() polyfill
-* Respond.js
-* Compass/Sass
-* normalize.css
-* aq_resize
-* bxSlider
-* Lazy Load
+* [HTML5shiv](https://github.com/aFarkas/html5shiv)
+* [matchMedia() polyfill](https://github.com/paulirish/matchMedia.js/)
+* [Respond.js](https://github.com/scottjehl/Respond)
+* [Sass](http://sass-lang.com/)
+* [Compass](http://compass-style.org/)
+* [normalize.css](http://necolas.github.com/normalize.css/)
+* [aq_resize](https://github.com/sy4mil/Aqua-Resizer)
+* [bxSlider](http://bxslider.com/)
+* [Socialite.js](http://socialitejs.com/)
+* [ColorBox](http://www.jacklmoore.com/colorbox)
+* [PhotoSwipe](http://www.photoswipe.com/)
+* [Lazy Load](http://www.appelsiini.net/projects/lazyload)
 
 ## Instalação ##
 
@@ -43,4 +47,4 @@ TODO: Escrever explicação de como enviar Pull Requests.
 Copyright 2013 - Grupo WordPress Brasil.
 
 O código PHP esta licenciado sob a Licença [GPLv2](http://www.gnu.org/licenses/gpl-2.0.txt).  
-Todos os arquivos CSS, SCSS, JS, imagens e outros não incluindo arquivos PHP estão licenciados como como [MIT](http://opensource.org/licenses/MIT) ou pela licença especificada dentro de seus arquivos.
+Todos os arquivos CSS, SCSS, JS, imagens e outros não incluindo arquivos PHP estão licenciados como [MIT](http://opensource.org/licenses/MIT) ou pela licença especificada dentro de seus arquivos.
