@@ -2,7 +2,7 @@ O tema vem preparado para usar [Socialite.js](http://socialitejs.com/) com botõ
 
 Para instalar o suporte é necessário incluir o arquivo dele no `functions.php`:
 
-    require_once get_template_directory() . '/inc/socialite.php';
+    require_once get_template_directory() . '/core/socialite/socialite-init.php';
 
 E dentro do loop de post utilizar:
 
