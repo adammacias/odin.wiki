@@ -1,4 +1,4 @@
-Para construir **Opções do Tema** é necessário usar a classe `Odin_Theme_Options` que pode ser encontrada em `inc/classes/class-theme-options.php`.
+Para construir **Opções do Tema** é necessário usar a classe `Odin_Theme_Options` que pode ser encontrada em `core/classes/class-theme-options.php`.
 
 Basta incluir ela no `functions.php` do tema da seguinte forma:
 
