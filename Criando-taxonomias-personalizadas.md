@@ -6,7 +6,7 @@ Para facilitar a criação de Taxonomias criamos uma classe para auxiliar a cons
 
 Devemos instanciar a classe para criar as Taxonomias:
 
-    $video = new Odin_Post_Type(
+    $video = new Odin_Taxonomy(
         'Video', // Nome (Singular) da nova Taxonomia.
         'video', // Slug do Taxonomia.
         'post', // Nome do tipo de conteúdo que a taxonomia irá fazer parte.
