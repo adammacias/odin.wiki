@@ -52,12 +52,10 @@ Você pode utilizar isso para adicionar ou alterar qualquer argumento do Post Ty
 
 Também é possível adicionar suas próprias taxonomias ao CPT que você criou. Ainda no `functions.php` chame a classe de taxonomia da seguinte forma:
 
-
     require_once get_template_directory() . '/core/classes/class-taxonomy.php';
-
-
 
 Depois basta dizer o tipo de taxonomia que será criada:
 
+    $video = new Odin_Taxonomy( 'Nome da Taxonomy', 'Slug', 'CPT' );
 
-    $video = new Odin_Taxonomy( 'Nome da Taxonomy', 'Slug', 'CPT' ); 
+Para mais detalhes sobre como criar Taxonomias consulte: [Criando Taxonomies](https://github.com/wpbrasil/odin/wiki/Criando-Taxonomies)
