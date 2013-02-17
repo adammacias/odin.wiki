@@ -49,3 +49,15 @@ E também é possível alterar os argumentos utilizando `set_arguments()`:
 
 No exemplo acima os "supports" foram modificados para ter apenas "title", "editor" e "thumbnail".
 Você pode utilizar isso para adicionar ou alterar qualquer argumento do Post Type.
+
+Também é possível adicionar suas próprias taxonomias ao CPT que você criou. Ainda no `functions.php` chame a classe de taxonomia da seguinte forma:
+
+
+    require_once get_template_directory() . '/core/classes/class-taxonomy.php';
+
+
+
+Depois basta dizer o tipo de taxonomia que será criada
+
+
+    $video = new Odin_Taxonomy( 'Tipo de Video', 'tipo', 'video' );
