@@ -57,7 +57,7 @@ Também é possível adicionar suas próprias taxonomias ao CPT que você criou.
 
 
 
-Depois basta dizer o tipo de taxonomia que será criada
+Depois basta dizer o tipo de taxonomia que será criada:
 
 
-    $video = new Odin_Taxonomy( 'Tipo de Video', 'tipo', 'video' );
+    $video = new Odin_Taxonomy( 'Nome da Taxonomy', 'Slug', 'CPT' ); 
