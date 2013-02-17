@@ -2,7 +2,7 @@ Para facilitar a criação de Post Type criamos uma classe para auxiliar a const
 
 É necessário chamar ela no `functions.php` da seguinte forma:
 
-    require_once get_template_directory() . '/inc/classes/class-post-type.php';
+    require_once get_template_directory() . '/core/classes/class-post-type.php';
 
 Devemos instanciar a classe para criar os Post Types:
 
@@ -47,5 +47,5 @@ E também é possível alterar os argumentos utilizando `set_arguments()`:
         )
     );
 
-No exemplo acima os "supports" foram modificados para ter apenas "title", "editor" e "thumbnail".  
+No exemplo acima os "supports" foram modificados para ter apenas "title", "editor" e "thumbnail".
 Você pode utilizar isso para adicionar ou alterar qualquer argumento do Post Type.
