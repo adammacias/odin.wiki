@@ -1,11 +1,11 @@
 # Odin Base Theme #
 
-* [URL do Tema](https://github.com/wpbrasil/odin-grid-system)
+* [URL do Tema](https://github.com/wpbrasil/odin)
 * [Grupo WordPress Brasil](https://www.facebook.com/groups/wordpress.brasil)
 
 ## Descrição do Projeto ##
 
-Bem vindos ao Odin, um tema base desenvolvido pelo [Grupo WordPress Brasil](https://www.facebook.com/groups/wordpress.brasil), para auxiliar no desenvolvimento ágil de temas para WordPress.  
+Bem vindos ao Odin, um tema base desenvolvido pelo [Grupo Wordpress Brasil](https://www.facebook.com/groups/wordpress.brasil), para auxiliar no desenvolvimento ágil de temas para Wordpress.
 
 ## Instalação ##
 
@@ -15,6 +15,14 @@ Envie a pasta "odin" para a pasta de temas padrão do WordPress `wp-content/them
 
 Informações de como usar as classes e funções do Odin na [Wiki Oficial](https://github.com/wpbrasil/odin/wiki/_pages)
 
+## Suportes a plugins ##
+
+Odin suporta nativamente os plugins:
+
+* [WooCommerce](http://wordpress.org/extend/plugins/woocommerce/)
+* [Jigoshop](http://wordpress.org/extend/plugins/jigoshop/)
+* [JetPack](http://wordpress.org/extend/plugins/jetpack/) Infinite Scroll
+
 ## Referências ##
 
 * [HTML5shiv](https://github.com/aFarkas/html5shiv)
@@ -22,7 +30,7 @@ Informações de como usar as classes e funções do Odin na [Wiki Oficial](http
 * [Respond.js](https://github.com/scottjehl/Respond)
 * [Sass](http://sass-lang.com/)
 * [Compass](http://compass-style.org/)
-* [normalize.css](http://necolas.github.com/normalize.css/)
+* [Grunt.js](http://gruntjs.com/)
 * [aq_resize](https://github.com/sy4mil/Aqua-Resizer)
 * [bxSlider](http://bxslider.com/)
 * [Socialite.js](http://socialitejs.com/)
@@ -46,9 +54,15 @@ Mais detalhes de como contribuir e enviar Pull Requests em [GitHub Collaborating
 
 [Como colaborar com projetos opensource com GitHub](http://www.youtube.com/watch?v=H3olaBo83As)
 
+## Changelog ##
+
+#### v1.0.0 - 24/03/2013 ####
+
+* Primeiro release.
+
 ## Copyright e Licença ##
 
 Copyright 2013 - Grupo WordPress Brasil.
 
-O código PHP esta licenciado sob a Licença [GPLv2](http://www.gnu.org/licenses/gpl-2.0.txt).  
+O código PHP esta licenciado sob a Licença [GPLv2](http://www.gnu.org/licenses/gpl-2.0.txt).
 Todos os arquivos CSS, SCSS, JS, imagens e outros não incluindo arquivos PHP estão licenciados como [MIT](http://opensource.org/licenses/MIT) ou pela licença especificada dentro de seus arquivos.
