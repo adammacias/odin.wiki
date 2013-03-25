@@ -1,17 +1,17 @@
 Criar [Metaboxs](http://codex.wordpress.org/Function_Reference/add_meta_box) no Odin é uma tarefa bem simples.
 
-Você deve chamar a classe em seu `functions.php` para que seja possível criar os Metaboxs:
+Você deve chamar a classe em seu `functions.php` para que seja possível criar as Metaboxes:
 
     require_once get_template_directory() . '/core/classes/class-metabox.php';
 
-Devemos instanciar a classe para criar o Metaboxs:
+Devemos instanciar a classe para criar as Metaboxes:
 
     $videos_metabox = new Odin_Metabox(
         'videos', // Slug/ID do Metabox.
         'Videos Configurações' // Nome do Metabox.
     );
 
-Depois basta configurar os campos do Metaboxs da seguinte forma:
+Depois basta configurar os campos das Metaboxes da seguinte forma:
 
     $videos_metabox->set_fields(
         array(
@@ -89,7 +89,7 @@ Depois basta configurar os campos do Metaboxs da seguinte forma:
 
 Estão disponíveis por padrão os tipos de campos: `text`, `textarea`, `checkbox`, `select`, `radio`, `image`, `editor`, `upload` e `color`.
 
-Para adicionar campos personalizados é necessário usar o hook `odin_metabox_SLUG`. O "SLUG" deve ser o ID do metabox.
+Para adicionar campos personalizados é necessário usar o hook `odin_metabox_SLUG`. O "SLUG" deve ser o ID da metabox.
 
 Exemplo de como funciona o hook:
 
