@@ -166,11 +166,19 @@ Basta incluir ela no `functions.php` do tema da seguinte forma:
 
 Para usar as Theme Options crie uma variável que vai armazenar toda a "aba". Basta passar o id da aba da seguinte forma:
 
-            $odin_general_opts = get_option( 'odin_general' );
+    $odin_general_opts = get_option( 'odin_general' );
 
 Depois é só chamar a variável criada com o id do campo desejado:
 
-            $odin_general_opts['editor'];
+    $odin_general_opts['editor'];
 
 _**Dica**: Para encontrar tanto o id da aba quanto do campo inspecione o input (ou checkbox ou qualquer outro) e observe a propriedade **name**. Em nosso exemplo o name é:_
 > name="odin_general[editor]"
+
+Também é possível chamar as opções utilizando a classe `Odin_Options_Helper`, para isso basta adicionar no `functions.php` a seguinte linha:
+
+    require_once get_template_directory() . '/core/classes/class-options-helper.php';
+
+E depois chamar a opção usando:
+
+    $odin_general_opts = new Odin_Options_Helper( 'odin_general', 'editor' );
