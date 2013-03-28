@@ -56,6 +56,12 @@ Mais detalhes de como contribuir e enviar Pull Requests em [GitHub Collaborating
 
 ## Changelog ##
 
+#### v1.1.0 - 27/03/2013 ####
+
+* Added Odin_Options_Helper class.
+* Added Grunt FTP.
+* Added Grunt rsync.
+
 #### v1.0.0 - 24/03/2013 ####
 
 * Primeiro release.
