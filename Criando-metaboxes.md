@@ -8,7 +8,8 @@ Devemos instanciar a classe para criar as Metaboxes:
 
     $videos_metabox = new Odin_Metabox(
         'videos', // Slug/ID do Metabox.
-        'Videos Configurações' // Nome do Metabox.
+        'Videos Configurações', // Nome do Metabox.
+        'post' // Slug do Post Type (opcional)
     );
 
 Depois basta configurar os campos das Metaboxes da seguinte forma:
@@ -114,4 +115,3 @@ Exemplo de como funciona o hook:
     add_action( 'odin_metabox_videos', 'odin_custom_metabox_fields', 1, 4 );
     // "1" marca a prioridade do Metaboxs e o valor "4" a quantidade de argumentos do metaboxs.
     // Observe que pegamos 4 argumentos: $type, $id, $current e $options.
-
