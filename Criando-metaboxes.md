@@ -7,9 +7,11 @@ Você deve chamar a classe em seu `functions.php` para que seja possível criar 
 Devemos instanciar a classe para criar as Metaboxes:
 
     $videos_metabox = new Odin_Metabox(
-        'videos', // Slug/ID do Metabox.
-        'Videos Configurações', // Nome do Metabox.
+        'videos', // Slug/ID do Metabox (obrigatório)
+        'Videos Configurações', // Nome do Metabox  (obrigatório)
         'post' // Slug do Post Type (opcional)
+        'normal' // Contexto (opções: normal, advanced, ou side) (opcional)
+        'high' // Prioridade (opções: high, core, default ou low) (opcional)
     );
 
 Depois basta configurar os campos das Metaboxes da seguinte forma:
