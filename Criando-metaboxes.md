@@ -117,3 +117,11 @@ Exemplo de como funciona o hook:
     add_action( 'odin_metabox_videos', 'odin_custom_metabox_fields', 1, 4 );
     // "1" marca a prioridade do Metaboxs e o valor "4" a quantidade de argumentos do metaboxs.
     // Observe que pegamos 4 argumentos: $type, $id, $current e $options.
+
+**Recuperando a informação de um Metabox**
+
+Para recuperar a informação de um Metabox use `get_post_meta();`
+
+Exemplo para pegar o valor do Metabox `test_text` dentro de um loop:
+
+`get_post_meta(get_the_ID(),'test_text', true);`
