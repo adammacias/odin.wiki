@@ -1,4 +1,4 @@
-Para ativar o ao **Photoswipe** basta descomentar as seguintes linhas no `functions.php`:
+Para ativar o ao **Photoswipe** basta descomentar a seguinte linha no `functions.php`:
 
 `require_once get_template_directory() . '/core/photoswipe/photoswipe-init.php';`
 
