@@ -1,7 +1,7 @@
-Para utilizar o **Photoswipe** você deve fazer o seguinte:
-
-Habilitar o suporte em seu `functions.php`:
+Para ativar o ao **Photoswipe** basta descomentar as seguintes linhas no `functions.php`:
 
 `require_once get_template_directory() . '/core/photoswipe/photoswipe-init.php';`
 
-Depois será necessário criar um arquivo.js que contenha as funções necessárias para a utilização do Photoswipe. Todos os exemplos e funcionalidades supordadas encontram-se no [site oficial do Photoswipe](http://www.photoswipe.com).
+Depois disso basta adicionar funções para ele no js/main.js
+
+Todos os exemplos e funcionalidades suportadas encontram-se no [site oficial do Photoswipe](http://www.photoswipe.com).
