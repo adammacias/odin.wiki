@@ -86,6 +86,12 @@ Depois basta configurar os campos das Metaboxes da seguinte forma:
                 'name' => 'Test Color',
                 'description' => 'Descrição do campo de color.',
                 'type' => 'color'
+            ),
+            array(
+                'id' => 'test_image_plupload',
+                'name' => 'Test Image Plupload',
+                'description' => 'Descrição do campo de image plupload.',
+                'type' => 'image_plupload'
             )
         )
     );
