@@ -9,8 +9,7 @@ Devemos instanciar a classe para criar as Taxonomias:
     $video = new Odin_Taxonomy(
         'Video', // Nome (Singular) da nova Taxonomia.
         'video', // Slug do Taxonomia.
-        'post', // Nome do tipo de conteúdo que a taxonomia irá fazer parte.
-        'm' // "sexo" da Taxonomia. Isso auxilia nos títulos como por exemplo "novo" ou "nova". Aceita os valores "m" ou "f"
+        'post' // Nome do tipo de conteúdo que a taxonomia irá fazer parte.
     );
 
 Com apenas isso é possível criar um Taxonomia do tipo "categoria" que tera no final o seguinte formato:
