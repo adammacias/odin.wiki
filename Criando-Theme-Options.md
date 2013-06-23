@@ -1,1 +1,0 @@
-Veja a documentação em [Odin - Opções do Tema](http://wpod.in/pt-br/docs/opcoes-do-tema/).
