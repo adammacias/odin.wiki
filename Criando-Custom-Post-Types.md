@@ -8,8 +8,7 @@ Devemos instanciar a classe para criar os Post Types:
 
     $video = new Odin_Post_Type(
         'Video', // Nome (Singular) do Post Type novo.
-        'video', // Slug do Post Type.
-        'm' // "sexo" do Post Type. Isso auxilia nos títulos como por exemplo "novo" ou "nova". Aceita os valores "m" ou "f"
+        'video' // Slug do Post Type.
     );
 
 Com apenas isso é possível criar um Post Type que tera no final o seguinte formato:
