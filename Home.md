@@ -8,4 +8,11 @@ Veja a documentação completa em http://wpod.in/pt-br/docs/
 
 * [Criando Custom Post Types](http://wpod.in/pt-br/docs/criando-custom-post-types/)
 * [Criando Custom Taxonomies](http://wpod.in/pt-br/docs/criando-custom-taxonomies/)
+* [Criando Metaboxes](http://wpod.in/pt-br/docs/criando-metaboxes/)
 * [Criando Opções para o Tema](http://wpod.in/pt-br/docs/criando-opcoes-para-tema/)
+* [Usando Grunt.JS](http://wpod.in/pt-br/docs/usando-grunt-js/)
+* [Usando SASS e Compass](http://wpod.in/pt-br/docs/usando-sass-e-compass/)
+* [Personalizando o Admin](http://wpod.in/pt-br/docs/personalizando-o-admin/)
+* [Usando Photoswipe](http://wpod.in/pt-br/docs/usando-photoswipe/)
+* [Criando Slideshows](http://wpod.in/pt-br/docs/criando-slideshows/)
+* [Usando Share Buttons (Socialite.js)](http://wpod.in/pt-br/docs/usando-share-buttons/)
