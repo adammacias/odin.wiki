@@ -36,9 +36,9 @@ Para o Grunt funcionar, você vai precisar criar dois arquivos na raiz do seu pr
 - lembrando que o arquivo config.rb que esta na pasta src é o arquivo que vai rodar para ser compilado.
 
 - Criando um arquivo css diferente para personalização para ser compilado.
-vá até a pasta wp-content/themes/odin-master/assets/sass e crie um arquivo nomedoarquivo.scss
+vá até a pasta wp-content/themes/odin-master/assets/sass e crie um arquivo nomedoarquivo.scss lembrando que esse arquivo tem que esta com a mesma estrutura do editor-style.scss, caso você não queira criar um arquivo personalizado, você poderá usar o editor-style.scss.
 
-obs.: para esse arquivo ser reconhecido no Sublime você deve instalar o Package Control [Package Control ](https://sublime.wbond.net/installation) 
+obs.: para esse arquivo SCSS seja reconhecido no caso do sublime você deve instalar o Package Control [Package Control ](https://sublime.wbond.net/installation) 
 
 - Mais não acabou, para que seu arquivo css faça alterações na página vc precisa chamar ele. Então vamos lá:
 vá na pasta wp-content/themes/odin-master/assets/ abra o arquivo "style.scss" e procure o comentário '// Odin Core Styles ' abaixo do @import " adin/core " adicione seu arquivo ex.: @import "seuarquivo"
