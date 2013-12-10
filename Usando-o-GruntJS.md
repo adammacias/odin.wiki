@@ -50,7 +50,7 @@ vá na pasta wp-content/themes/odin-master/assets/ abra o arquivo "style.scss" e
 
 ***
 
-caso não esteja usando o odin crie os eguintes arquivos:
+caso não esteja usando o odin crie os seguintes arquivos:
 
 ## O package.json
 
