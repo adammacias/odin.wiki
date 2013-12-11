@@ -9,14 +9,23 @@ O GruntJS é um “Task Runner”(agente de tarefas). Ele roda a partir do Termi
 - primeira coisa a se fazer é instalar o node.js
 O Grunt precisa do Node.JS e NPM. Então primeiro baixe e instale o Node.JS: [node.js](http://nodejs.org/download/)
 
-- caso você ja tenha o Grunt instalado remova-o com os seguintes comandos
-**`npm uninstall -g grunt`**
+- caso você ja tenha o Grunt instalado remova-o com os seguintes comandos:
+
+```bash
+npm uninstall -g grunt
+```
 
 - Se por acaso você não tiver permissão para desinstalar, provavelmente vai precisar usar o sudo(para mac) para windows basta iniciar o terminal como administrador:
-**`sudo npm uninstall -g grunt`**
+
+```bash
+sudo npm uninstall -g grunt
+```
 
 - Após isso, instale o Grunt com o comando: 
-**`npm install -g grunt-cli`**
+
+```bash
+npm install -g grunt-cli
+```
 
 - Agora você já tem o comando grunt disponível no seu terminal o/
 
@@ -28,8 +37,11 @@ Para o Grunt funcionar, você vai precisar criar dois arquivos na raiz do seu pr
 
 ### wp-content/themes/odin-master/src
 
-- depois de entrar na pasta "src" pelo seu terminal de o seguinte comando para instalar o grunt.
-`npm install`
+- depois de entrar na pasta "src" pelo seu terminal de o seguinte comando para instalar o grunt:
+
+```bash
+npm install
+```
 
 - após esse processo seu grunt esta instalado.
 
@@ -43,8 +55,11 @@ obs.: para esse arquivo SCSS seja reconhecido no caso do sublime você deve inst
 - Mais não acabou, para que seu arquivo css faça alterações na página vc precisa chamar ele. Então vamos lá:
 vá na pasta wp-content/themes/odin-master/assets/ abra o arquivo "style.scss" e procure o comentário '// Odin Core Styles ' abaixo do @import " adin/core " adicione seu arquivo ex.: @import "seuarquivo"
 
-- após isso é só digitar na linha de comando do terminal
-`grunt watch`
+- após isso é só digitar na linha de comando do terminal:
+
+```bash
+grunt watch
+```
 
 - e pronto seu arquivo ja esta sendo compilado e sendo observado pelo grunt.
 
@@ -57,12 +72,15 @@ caso não esteja usando o odin crie os seguintes arquivos:
 O package.json é um arquivo do Node.JS. Nele estarão algumas informações sobre o seu projeto e os plugins que o Grunt vai utilizar.
 
 O seu package.json deve se parecer com isso:
-`{
+
+```
+{
   "name": "project_name",
   "version": "1.0.0",
   "title": "Project Title",
   "homepage": "http://www.yoursite.com.br"
-}`
+}
+```
 
 Preencha name, version, title e homepage conforme o seu projeto.
 
@@ -72,20 +90,22 @@ O Gruntfile.js é o arquivo de configuração do Grunt. Nele você vai dizer tud
 
 Seu arquivo Gruntfile.js deve ter a seguinte estrutura:
 
-`module.exports = function( grunt ) {
+```js
+module.exports = function( grunt ) {
  
   grunt.initConfig({
     // Tasks que o Grunt deve executar
   });
-};`
+};
+```
 
- Agora que você tem os dois arquivos necessários, vamos ver o Grunt funcionando!
+Agora que você tem os dois arquivos necessários, vamos ver o Grunt funcionando!
 
 exemplo de como criar um projeto do zero com o grunt, sua estrutura de arquivos para compilação.
 
 # GruntJS na prática
 
- Vamos criar um pequeno projeto para testar algumas funcionalidades do Grunt. Para CSS, vamos utilizar SASS. Ao final deste tutorial, você estará apto a aplicar o uso do Grunt nos seus projetos sem medo!
+Vamos criar um pequeno projeto para testar algumas funcionalidades do Grunt. Para CSS, vamos utilizar SASS. Ao final deste tutorial, você estará apto a aplicar o uso do Grunt nos seus projetos sem medo!
 
 Crie um diretório onde ficarão todos os arquivos do projeto. Vamos chamá-lo de grunt-test.
 
@@ -97,7 +117,8 @@ No diretório _js, crie um arquivo chamado scripts.js; e em _sass, crie um arqui
 
 A estrutura deve ficar assim:
 
-`grunt-test (dir)
+```
+grunt-test (dir)
   |_ index.html
   |_ package.json
   |_ Gruntfile.js
@@ -105,7 +126,8 @@ A estrutura deve ficar assim:
     |_ _js (dir)
       |_ scripts.js
     |_ _sass (dir)
-      |_ style.sass`
+      |_ style.sass
+```
 
 Com os arquivos criados, vamos instalando os plugins do Grunt conforme a nossa necessidade.
 
@@ -117,7 +139,8 @@ Comece instalando o grunt:
 
 Esse comando instala o grunt localmente para o seu projeto e grava uma referência para ele em devDependencies, no arquivo package.json, que agora está com essa estrutura:
 
-`{
+```
+{
   "name": "project_name",
   "version": "1.0.0",
   "title": "Project Title",
@@ -125,7 +148,8 @@ Esse comando instala o grunt localmente para o seu projeto e grava uma referênc
   "devDependencies": {
     "grunt": "~0.4.1"
   }
-}`
+}
+```
 
 Veja que foi adicionado as linhas 6-8 sem você precisar mexer no arquivo.
 
@@ -137,7 +161,8 @@ Vamos colocar algum conteúdo nos nossos arquivos para ver o grunt funcionando.
 
 # Estrutura do index.html
 
-`<!DOCTYPE html>
+```html
+<!DOCTYPE html>
 <html lang="pt-br">
 <head>
   <meta charset="utf-8">
@@ -148,7 +173,8 @@ Vamos colocar algum conteúdo nos nossos arquivos para ver o grunt funcionando.
   <h1>Teste com GruntJS</h1>
   <script src="main.js"></script>
 </body>
-</html>`
+</html>
+```
 
 ”Mas esses arquivos style.css e main.js nem existem! Tá locão?”
 
@@ -156,7 +182,8 @@ Não, não estou locão. Esses arquivos serão gerados pelo Grunt. Logo veremos 
 
 # Estrutura do arquivo assets/_sass/style.sass
 
-`@charset "utf-8"
+```sass
+@charset "utf-8"
  
 body
   margin: 0
@@ -165,10 +192,12 @@ body
 h1
   font: 13px Arial, sans-serif
   color: #333`
+```
 
 # Estrutura do arquivo assets/_js/scripts.js
 
-`(function( window, document, undefined ){
+```js
+(function( window, document, undefined ){
   var obj = function() {
     return {
  
@@ -185,7 +214,8 @@ h1
   }; // obj
  
   obj().init();
-})( window, document );`
+})( window, document );
+```
 
 Agora vamos configurar o arquivo Gruntfile.js, dizendo a ele o que deve fazer com nossos arquivos fonte.
 
@@ -197,12 +227,15 @@ O primeiro passo é instalar o plugin que faz a minificação, que chama-se grun
 
 Para instalar o uglify, use o mesmo esquema para instalar o grunt:
 
-`npm install grunt-contrib-uglify --save-dev`
+```bash
+npm install grunt-contrib-uglify --save-dev
+```
 
 O uglify também será adicionado ao seu arquivo package.json.
 
 Agora deixe seu arquivo GruntJS dessa forma:
 
+```js
 module.exports = function( grunt ) {
  
   grunt.initConfig({
@@ -230,6 +263,7 @@ module.exports = function( grunt ) {
   grunt.registerTask( 'default', [ 'uglify' ] );
  
 };
+```
 
 O que está acontecendo aqui?
 
@@ -253,11 +287,14 @@ No nosso exemplo, ao executarmos o comando grunt no terminal, ele vai executar a
 
 Para compilar o SASS, vamos usar o plugin grunt-contrib-sass. Para instalar:
 
-`npm install grunt-contrib-sass --save-dev`
+```bash
+npm install grunt-contrib-sass --save-dev
+```
 
 Vamos configurá-lo no Gruntfile.js assim:
 
-`module.exports = function( grunt ) {
+```js
+module.exports = function( grunt ) {
  
   grunt.initConfig({
  
@@ -295,7 +332,8 @@ Vamos configurá-lo no Gruntfile.js assim:
   // Tarefas que serão executadas
   grunt.registerTask( 'default', [ 'uglify', 'sass' ] );
  
-};`
+};
+```
 
 Inserimos a tarefa, dizemos que vai gerar o arquivo comprimido (em style : “compressed”), incluímos o plugin e adicionamos a tarefa “sass” na nossa task default.
 
@@ -307,11 +345,14 @@ SIM! Mentira :P O Grunt tem um plugin chamado watch, que fica “assistindo” o
 
 # Watch
 
-`npm install grunt-contrib-watch --save-dev`
+```bash
+npm install grunt-contrib-watch --save-dev
+```
 
 Configurando a tarefa:
 
-`module.exports = function( grunt ) {
+```js
+module.exports = function( grunt ) {
  
   grunt.initConfig({
  
@@ -367,7 +408,8 @@ Configurando a tarefa:
   grunt.registerTask( 'w', [ 'watch' ] );
  
 };
-`
+```
+
 Para configurar o watch, fizemos o seguinte: configuramos a tarefa normalmente, passando em files os arquivos que devem ser assistidos (todos os arquivos dentro de assets/_js e assets/_sass) e incluímos o plugin. Mas na hora de configurar a task, fizemos uma magia diferente:
 
 Eu criei uma nova task chamada “w” que vai rodar a task “watch”. Quando eu digitar “grunt w” no terminal, ele vai rodar a task watch, que tem acoplada a ela as tasks “uglify” e “sass”. Olha que doido! E para parar de assistir, pressione Ctrl + C.
