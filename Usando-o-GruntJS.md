@@ -191,7 +191,7 @@ body
  
 h1
   font: 13px Arial, sans-serif
-  color: #333`
+  color: #333
 ```
 
 # Estrutura do arquivo assets/_js/scripts.js
