@@ -28,21 +28,19 @@ Perceba que foi instalado o grunt-cli e não o grunt. Isso permite que você ten
 
 
 ### Compilando CSS e JS - `grunt`
-O comando `grunt` vai compilar todos os arquivos .SASS, fazer os testes do jshint e por fim o uglify do js.
+O comando `grunt` vai compilar todos os arquivos SASS fazer o lint dos scritps, concatenar e minificar os mesmos.
 
 
 #### Acompanhando as mudanças - `grunt w`
-`grunt watch` ficará observando os arquivos do SASS e irá compilar eles caso alguma alteração seja feita. Além disso o comando ainda executa o jshint e uglify no javascript.
-
-Os arquivos do SASS estão na pasta `assets/sass/`
+`grunt w` ficará observando os arquivos do SASS, e as tarefas do JShint e Ugilfy. Caso alguma alteração seja feita ela será recompiada automaticamente.
 
 
 #### Minificando Imagens - `grunt o`
-`grunt optimize` vai minificar todos os arquivos .JPG, .PNG e .GIF do tema.
+`grunt o` vai minificar todos os arquivos .JPG, .PNG e .GIF do tema.
 
 
 #### Fazendo deploy via FTP - `grunt f`
-`grunt f` vai subir os arquivos do Odin via ftp para o seu servior, mas para isso é necessário configurar os dados no arquivo `Gruntfile.js` e `.ftppass`.
+`grunt f` vai subir os arquivos do Odin via ftp para o seu servidor, mas para isso é necessário configurar os dados no arquivo `Gruntfile.js` e `.ftppass`.
 
 Crie um arquivo chamado .ftppass na pasta `wp-content/themes/odin-master/src` com a seguinte estrutura:
 
