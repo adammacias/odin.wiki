@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 Para facilitar a criação de tipos de conteúdo (Post Type) criamos a classe Odin_Post_Type para auxiliar a construção.
 Índice:
 
