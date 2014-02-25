@@ -1,16 +1,6 @@
-[[_TOC_]]
-
 Para facilitar a criação de tipos de conteúdo (Post Type) criamos a classe Odin_Post_Type para auxiliar a construção.
-Índice:
 
-    Instalação
-    Criando um Post Type
-    Configurando os títulos ($labels)
-    Configurando os argumentos
-    Exemplo completo
-    Código Fonte
-
-Instalação:
+# Instalação: #
 
 Adicione a seguinte linha em seu functions.php:
 
