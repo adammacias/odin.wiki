@@ -93,4 +93,4 @@ add_action( 'init', 'odin_video_taxonomy', 1 );
 
 ## Código fonte: ##
 
-`Odin_Taxonomy` esta localizado em core/classes/class-taxonomy.php.
+`Odin_Taxonomy` esta localizado em [`core/classes/class-taxonomy.php`](https://github.com/wpbrasil/odin/blob/master/core/classes/class-taxonomy.php).
