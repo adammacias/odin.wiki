@@ -7,7 +7,7 @@
 Veja a documentação completa em http://wpod.in/pt-br/docs/
 
 * [Criando Custom Post Types](https://github.com/wpbrasil/odin/wiki/Classe-Odin_Post_Type)
-* [Criando Custom Taxonomies](http://wpod.in/pt-br/docs/criando-custom-taxonomies/)
+* [Criando Custom Taxonomies](https://github.com/wpbrasil/odin/wiki/Classe-Odin_Taxonomy)
 * [Criando Metaboxes](http://wpod.in/pt-br/docs/criando-metaboxes/)
 * [Criando Opções para o Tema](http://wpod.in/pt-br/docs/criando-opcoes-para-tema/)
 * [Usando Grunt.JS](http://wpod.in/pt-br/docs/usando-grunt-js/)
