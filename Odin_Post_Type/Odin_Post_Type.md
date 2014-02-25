@@ -1,6 +1,6 @@
 Para facilitar a criação de tipos de conteúdo (Post Type) criamos a classe Odin_Post_Type para auxiliar a construção.
 
-# Instalação: #
+## Instalação: ##
 
 Adicione a seguinte linha em seu functions.php:
 
