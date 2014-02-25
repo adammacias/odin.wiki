@@ -6,3 +6,5 @@
 * Configurando os argumentos
 * Exemplo completo
 * Código Fonte
+
+[[_TOC_]]
