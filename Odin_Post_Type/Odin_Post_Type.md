@@ -68,7 +68,7 @@ $video->set_arguments(
 
 No exemplo acima, os "supports" foram modificados para ter apenas "title", "editor" e "thumbnail". Você pode utilizar isso para adicionar ou alterar qualquer argumento do Post Type.
 
-São aceitos todos os argumentos da função `[register_post_type()](http://codex.wordpress.org/Function_Reference/register_post_type#Arguments)`.
+São aceitos todos os argumentos da função [`register_post_type()`](http://codex.wordpress.org/Function_Reference/register_post_type#Arguments).
 
 ## Exemplo completo ##
 
@@ -99,4 +99,4 @@ add_action( 'init', 'odin_video_cpt', 1 );
 
 ## Código fonte: ##
 
-Odin_Post_Type esta localizado em `[core/classes/class-post-type.php](https://github.com/wpbrasil/odin/blob/master/core/classes/class-post-type.php)`.
+Odin_Post_Type esta localizado em [`core/classes/class-post-type.php`](https://github.com/wpbrasil/odin/blob/master/core/classes/class-post-type.php).
