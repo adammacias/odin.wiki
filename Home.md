@@ -1,10 +1,4 @@
-## Website do projeto: ##
-
-[http://wpod.in/](http://wpod.in/)
-
 ## Documentação: ##
-
-Veja a documentação completa em http://wpod.in/pt-br/docs/
 
 * [Criando Custom Post Types](https://github.com/wpbrasil/odin/wiki/Classe-Odin_Post_Type)
 * [Criando Custom Taxonomies](https://github.com/wpbrasil/odin/wiki/Classe-Odin_Taxonomy)
