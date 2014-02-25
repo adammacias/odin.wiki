@@ -1,4 +1,4 @@
-### Índice: ###
+# Índice: #
 
 * [Instalação](#wiki-instalação)
 * [Criando um Post Type](#wiki-criando-um-post-type)
