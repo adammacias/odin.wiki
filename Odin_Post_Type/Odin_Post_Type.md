@@ -52,7 +52,7 @@ $video->set_labels(
 );
 ```
 
-São aceitos todos os $labels da função `[register_post_type()](http://codex.wordpress.org/Function_Reference/register_post_type#Arguments)`.
+São aceitos todos os $labels da função [`register_post_type()`](http://codex.wordpress.org/Function_Reference/register_post_type#Arguments).
 
 ## Configurando os argumentos: ##
 
