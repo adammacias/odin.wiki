@@ -1,23 +1,27 @@
-Para facilitar a criação de tipos de conteúdo (Post Type) criamos a classe Odin_Post_Type para auxiliar a construção.
+Para facilitar a criação de **tipos de conteúdo** (Post Type) criamos a classe `Odin_Post_Type` para auxiliar a construção.
 
 ## Instalação: ##
 
-Adicione a seguinte linha em seu functions.php:
+Adicione a seguinte linha em seu `functions.php`:
 
+```php
 require_once get_template_directory() . '/core/classes/class-post-type.php';
+```
 
-[top]
-Criando um Post Type:
+## Criando um Post Type: ##
 
 Devemos instanciar a classe para criar os Post Types:
 
+```php
 $video = new Odin_Post_Type(
     'Video', // Nome (Singular) do Post Type.
     'video' // Slug do Post Type.
 );
+```
 
 Com apenas isso é possível criar um Post Type que irá ter os seguintes argumentos:
 
+```php
 $args = array(
     'labels'              => $labels,
     'hierarchical'        => false,
@@ -34,40 +38,43 @@ $args = array(
     'rewrite'             => true,
     'capability_type'     => 'post'
 );
+```
 
-[top]
-Configurando os títulos ($labels):
+## Configurando os títulos ($labels): ##
 
-É possível alterar os $labels utilizando o método set_labels():
+É possível alterar os $labels utilizando o método `set_labels()`:
 
+```php
 $video->set_labels(
     array(
         'menu_name' => __( 'Meus Videos', 'odin' )
     )
 );
+```
 
-São aceitos todos os $labels da função register_post_type().
+São aceitos todos os $labels da função `[register_post_type()](http://codex.wordpress.org/Function_Reference/register_post_type#Arguments)`.
 
-[top]
-Configurando os argumentos:
+## Configurando os argumentos: ##
 
-Também é possível modificar os argumentos ao seu gosto utilizando o método set_arguments():
+Também é possível modificar os argumentos ao seu gosto utilizando o método `set_arguments()`:
 
+```php
 $video->set_arguments(
     array(
         'supports' => array( 'title', 'editor', 'thumbnail' )
     )
 );
+```
 
 No exemplo acima, os "supports" foram modificados para ter apenas "title", "editor" e "thumbnail". Você pode utilizar isso para adicionar ou alterar qualquer argumento do Post Type.
 
-São aceitos todos os argumentos da função register_post_type().
+São aceitos todos os argumentos da função `[register_post_type()](http://codex.wordpress.org/Function_Reference/register_post_type#Arguments)`.
 
-[top]
-Exemplo completo
+## Exemplo completo ##
 
 Exemplo de como utilizar e funcionar corretamente as traduções:
 
+```php
 function odin_video_cpt() {
     $video = new Odin_Post_Type(
         'Video', // Nome (Singular) do Post Type.
@@ -88,9 +95,8 @@ function odin_video_cpt() {
 }
 
 add_action( 'init', 'odin_video_cpt', 1 );
+```
 
-[top]
-Código fonte:
+## Código fonte: ##
 
-Odin_Post_Type esta localizado em core/classes/class-post-type.php.
-[top]
+Odin_Post_Type esta localizado em `[core/classes/class-post-type.php](https://github.com/wpbrasil/odin/blob/master/core/classes/class-post-type.php)`.
