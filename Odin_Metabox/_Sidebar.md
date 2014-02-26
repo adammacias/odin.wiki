@@ -7,5 +7,5 @@
 * [Utilizando os campos do Metabox no seu tema](#wiki-utilizando-os-campos-do-metabox-no-seu-tema)
 * [Actions da classe](#wiki-actions-da-classe)
 * [Exemplo](#wiki-exemplo)
-* [Screenshot]()
-* [Código Fonte]()
+* [Screenshot](#wiki-screenshot)
+* [Código Fonte](#wiki-código-fonte)
