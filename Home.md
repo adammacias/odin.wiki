@@ -2,9 +2,9 @@
 
 * [Criando Custom Post Types](https://github.com/wpbrasil/odin/wiki/Classe-Odin_Post_Type)
 * [Criando Custom Taxonomies](https://github.com/wpbrasil/odin/wiki/Classe-Odin_Taxonomy)
-* [Criando Metaboxes](http://wpod.in/pt-br/docs/criando-metaboxes/)
+* [Criando Metaboxes](https://github.com/wpbrasil/odin/wiki/Classe-Odin_Metabox)
 * [Criando Opções para o Tema](http://wpod.in/pt-br/docs/criando-opcoes-para-tema/)
-* [Usando Grunt.JS](http://wpod.in/pt-br/docs/usando-grunt-js/)
+* [Usando Grunt.JS](https://github.com/wpbrasil/odin/wiki/Usando-o-GruntJS)
 * [Usando SASS e Compass](http://wpod.in/pt-br/docs/usando-sass-e-compass/)
 * [Personalizando o Admin](http://wpod.in/pt-br/docs/personalizando-o-admin/)
 * [Usando Photoswipe](http://wpod.in/pt-br/docs/usando-photoswipe/)
