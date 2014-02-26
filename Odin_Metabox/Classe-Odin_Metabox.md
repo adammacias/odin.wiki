@@ -44,19 +44,19 @@ Tipos de campo:
 
 ### Estão disponível os seguintes tipos de campo: ###
 
-* text
-* textarea
-* input
-* checkbox
-* select
-* radio
-* editor
-* image
-* image_plupload
-* upload
-* color
-* title
-* separator
+* [text](#wiki-text)
+* [textarea](#wiki-textarea)
+* [input](#wiki-input)
+* [checkbox](#wiki-checkbox)
+* [select](#wiki-select)
+* [radio](#wiki-radio)
+* [editor](#wiki-editor)
+* [image](#wiki-image)
+* [image_plupload](#wiki-image_plupload)
+* [upload](#wiki-upload)
+* [color](#wiki-color)
+* [title](#wiki-title)
+* [separator](#wiki-separator)
 
 #### text ####
 
@@ -312,9 +312,9 @@ Exemplo para pegar o valor do *Metabox* `your_id_name` dentro de um loop:
 
 Nesta classe temos 3 actions que são:
 
-* [odin_metabox_table_before_SLUG]()
-* [odin_metabox_table_after_SLUG]()
-* [odin_metabox_field_SLUG]()
+* [odin_metabox_table_before_SLUG](#wiki-odin_metabox_table_before_slug)
+* [odin_metabox_table_after_SLUG](#wiki-odin_metabox_table_after_slug)
+* [odin_metabox_field_SLUG](#wiki-odin_metabox_field_slug)
 
 #### odin_metabox_table_before_SLUG ####
 
@@ -701,7 +701,7 @@ function video_metabox_example() {
 }
 
 add_action( 'init', 'video_metabox_example', 1 );
-```php
+```
 
 ## Screenshot ##
 
