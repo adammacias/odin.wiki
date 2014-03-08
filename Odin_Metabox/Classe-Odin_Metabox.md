@@ -8,7 +8,7 @@ Adicione a seguinte linha no functions.php do seu tema:
 require_once get_template_directory() . '/core/classes/class-metabox.php';
 ```
 
-<small>[topo](#head)</small>
+<small>[topo](#wiki-wrapper)</small>
 
 ## Criando um Metabox: ##
 
