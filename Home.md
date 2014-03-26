@@ -3,6 +3,7 @@
 * [Criando Custom Post Types](https://github.com/wpbrasil/odin/wiki/Classe-Odin_Post_Type)
 * [Criando Custom Taxonomies](https://github.com/wpbrasil/odin/wiki/Classe-Odin_Taxonomy)
 * [Criando Metaboxes](https://github.com/wpbrasil/odin/wiki/Classe-Odin_Metabox)
+* [Criando User Metas](https://github.com/wpbrasil/odin/wiki/Classe-Odin_User_Meta)
 * [Criando Opções para o Tema](http://wpod.in/pt-br/docs/criando-opcoes-para-tema/)
 * [Usando Grunt.JS](https://github.com/wpbrasil/odin/wiki/Usando-o-GruntJS)
 * [Usando SASS e Compass](http://wpod.in/pt-br/docs/usando-sass-e-compass/)
