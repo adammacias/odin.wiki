@@ -15,7 +15,7 @@ Você deve instanciar a classe para criar o *user meta* da seguinte forma:
 ```php
 $adicionais_user_meta = new Odin_User_Meta(
     'adicionais', // Slug/ID do User Meta (obrigatório)
-    'Informações Adicionais', // Nome do User Meta  (obrigatório)
+    'Informações Adicionais' // Nome do User Meta  (obrigatório)
 );
 ```
 
