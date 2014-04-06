@@ -16,18 +16,14 @@ Para compilar os arquivos direto em produção rode `compass compile -e producti
 Os arquivos do Odin no SASS estão estruturados da seguinte forma
 
 ```
-/*
-sass/  
-    style.scss (arquivo para desenvolvimento)
-    bootstrap/ (Arquivos do Bootstrap SASS)
-    partials/
-        _print.scss (folha de estilos para impressão)
-    utilities/
-        _helpers.scss (helpers de css)
-    wordpress/
-        _comments.scss (estilos básicos para comentários do WordPress)
-        _core.scss (estilos para classes padrões do WordPress)
-*/
+sass/
+├──style.scss (arquivo para desenvolvimento)
+├── bootstrap/ (Arquivos do Bootstrap SASS)
+├── partials/
+│   └── _print.scss (folha de estilos para impressão)
+└── utilities/
+    ├── _comments.scss (estilos básicos para comentários do WordPress)
+    └── _core.scss (estilos para classes padrões do WordPress)
 ```
 
 ## Código Fonte ##
