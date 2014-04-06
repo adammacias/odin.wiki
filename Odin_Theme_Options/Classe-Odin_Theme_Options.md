@@ -1,7 +1,7 @@
 É possível construir uma página de *Opções do Tema* utilizando a classe `Odin_Theme_Options` que pode ser encontrada em `core/classes/class-theme-options.php`.
 
-## Instalação: <sub><sup>[Topo](#)</sup></sub> ##
-
+Instalação: <span style="text-align:right">[![](http://wpod.in/wp-content/uploads/2014/04/1396836708_icon-arrow-up-b.png)](#)</span>
+-----------
 Adicione a seguinte linha em seu `functions.php`
 
 ```php
