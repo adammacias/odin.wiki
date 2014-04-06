@@ -8,7 +8,7 @@ Adicione a seguinte linha em seu `functions.php`
 require_once get_template_directory() . '/core/classes/class-theme-options.php';
 ```
 
-## Criando Página: ## - [Topo](#)
+## Criando Página: <sub><sup><sub><sup>[Topo](#)</sup></sub></sup></sub> ##
 
 Devemos instanciar a classe `Odin_Theme_Options`
 
