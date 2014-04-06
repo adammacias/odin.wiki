@@ -417,4 +417,4 @@ echo odin_contact_form()->render();
 
 Odin_Contact_Form esta localizado em [`core/classes/class-contact-form.php`](https://github.com/wpbrasil/odin/blob/master/core/classes/class-contact-form.php).
 
-[top](#wiki)
+[top](#)
