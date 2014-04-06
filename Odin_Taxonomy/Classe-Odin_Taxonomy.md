@@ -12,8 +12,8 @@ require_once get_template_directory() . '/core/classes/class-taxonomy.php';
 
 ```php
 $video = new Odin_Taxonomy(
-    'Video', // Nome (Singular) da nova Taxonomia.
-    'video', // Slug do Taxonomia.
+    'Categoria', // Nome (Singular) da nova Taxonomia.
+    'categoria', // Slug do Taxonomia.
     'post' // Nome do tipo de conteúdo que a taxonomia irá fazer parte.
 );
 ```
@@ -39,7 +39,7 @@ $args = array(
 ```php
 $video->set_labels(
     array(
-        'menu_name' => __( 'Meus Videos', 'odin' )
+        'menu_name' => __( 'Tipos de vídeo', 'odin' )
     )
 );
 ```
@@ -70,8 +70,8 @@ Exemplo de como utilizar e funcionar corretamente as traduções:
 ```php
 function odin_video_taxonomy() {
     $video = new Odin_Taxonomy(
-        'Video', // Nome (Singular) da nova Taxonomia.
-        'video', // Slug do Taxonomia.
+        'Categoria', // Nome (Singular) da nova Taxonomia.
+        'categoria', // Slug do Taxonomia.
         'post' // Nome do tipo de conteúdo que a taxonomia irá fazer parte.
     );
 
