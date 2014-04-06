@@ -1,6 +1,6 @@
 É possível construir uma página de *Opções do Tema* utilizando a classe `Odin_Theme_Options` que pode ser encontrada em `core/classes/class-theme-options.php`.
 
-## Instalação: <sup>[Topo](#)</sup> ##
+## Instalação: <sub><sup>[Topo](#)</sup></sub> ##
 
 Adicione a seguinte linha em seu `functions.php`
 
