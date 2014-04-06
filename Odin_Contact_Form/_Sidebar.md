@@ -1,7 +1,7 @@
 **Índice:**
 
 * [Instalação](#wiki-instalação)
-* [Criando um Post Type](#wiki-criando-um-formulario-de-contato)
+* [Criando um Formulário](#wiki-criando-um-formulário-de-contato)
 * [Tipos de Campo](#wiki-tipos-de-campo)
  * [text](#wiki-text)
  * [email](#wiki-email)
@@ -11,13 +11,13 @@
  * [checkbox](#wiki-textbox)
  * [select](#wiki-select)
  * [radio](#wiki-radio)
-* [Configurando o assunto do e-mail](#wiki-configurando-o-assunto-do-email)
+* [Configurando o assunto do e-mail](#wiki-configurando-o-assunto-do-e-mail)
 * [Configurando o tipo de conteúdo](#wiki-configurando-o-tipo-de-conteúdo)
-* [Configurando e-mail de resposta](#wiki-configurando-email-de-resposta)
+* [Configurando e-mail de resposta](#wiki-configurando-e-mail-de-resposta)
 * [Exibindo Formulário de Contato no tema](#wiki-exibindo-formulário-de-contato-no-tema)
 * [Filtros da Classe](#wiki-filtros-da-classe)
- * [odin_contact_form_message_footer](#wiki-odin_contact_form_message_footer)
- * [odin_contact_form_mail_headers](#wiki-odin_contact_form_mail_headers)
+ * [contact_form_message_footer](#wiki-odin_contact_form_message_footer)
+ * [contact_form_mail_headers](#wiki-odin_contact_form_mail_headers)
 * [Exemplo Completo](#wiki-exemplo-completo)
-* [Codigo Fonte](#wiki-codigo-fonte)
+* [Codigo Fonte](#wiki-código-fonte)
 
