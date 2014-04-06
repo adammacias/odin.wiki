@@ -257,7 +257,7 @@ Para criar o assunto do e-mail é possível usar placeholders em forma de shortc
 * ```[sent_date]``` – Data de envio
 * ```[sent_time]``` – Hora de envio
 
-## Configurando o tipo de conteúdo do e-mail: ##
+## Configurando o tipo de conteúdo: ##
 
 Os e-mails são enviados como texto puro, entretanto é possível configurar para serem enviados em HTML utilizando o método ```set_content_type()```:
 
@@ -265,7 +265,7 @@ Os e-mails são enviados como texto puro, entretanto é possível configurar par
 $form->set_content_type( 'html' );
 ```
 
-## Configurando o e-mail de resposta: ##
+## Configurando e-mail de resposta: ##
 
 Por padrão os e-mails são enviados pela ```função wp_mail()``` que utiliza o e-mail cadastrado nas configurações do site para enviar.
 Esta é a melhor forma de enviar um e-mail, pois usando o e-mail de quem preenche o formulário o e-mail pode ser marcado como spam e bloqueado antes de chegar na sua caixa de mensagens.
@@ -276,7 +276,7 @@ Entretanto você pode configurar o e-mail que você irá responder utilizando o 
 $form->set_reply_to( 'id_do_campo_de_email' );
 ```
 
-## Exibindo o formulário de contato no seu tema: ##
+## Exibindo Formulário de Contato no tema: ##
 
 Com tudo configurado você já poderá exibir o formulário de contato no seu tema utilizando o método ```render()```.
 Veja um exemplo com a função que chamamos de ```odin_contact_form()```:
@@ -307,7 +307,7 @@ function odin_contact_form_message_header_html( $html ) {
 add_filter( 'odin_contact_form_message_header_contact_form', 'odin_contact_form_message_header_html' );
 ```
 
-### odin_contact_form_message_footer_SLUG ###
+### odin_contact_form_message_footer ###
 
 Este filtro é responsável pelo **final** do corpo do e-mail enviado. Você pode utiliza-lo para adicionar HTML ou mensagem no seu e-mail.
 
@@ -326,7 +326,7 @@ function odin_contact_form_message_footer_html( $html ) {
 add_filter( 'odin_contact_form_message_footer_contact_form', 'odin_contact_form_message_footer_html' );
 ```
 
-### odin_contact_form_mail_headers_SLUG ###
+### odin_contact_form_mail_headers ###
 
 Utilize este filtro para personalizar o cabeçalho/headers do e-mail.
 
