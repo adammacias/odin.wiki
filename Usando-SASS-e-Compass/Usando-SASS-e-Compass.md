@@ -17,7 +17,7 @@ Os arquivos do Odin no SASS estão estruturados da seguinte forma
 
 ```
 sass/
-├──style.scss (arquivo para desenvolvimento)
+├── style.scss (arquivo para desenvolvimento)
 ├── bootstrap/ (Arquivos do Bootstrap SASS)
 ├── partials/
 │   └── _print.scss (folha de estilos para impressão)
