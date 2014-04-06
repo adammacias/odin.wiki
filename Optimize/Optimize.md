@@ -68,3 +68,7 @@ Estes estilos já estão presentes no `style.css` compilado ou dentro do arquivo
 `odin_modify_tag_rel()` remove o `rel="tag"` e adiciona `rel="nofollow"` nos links de tags do `the_tag()` e widgets.
 
 rel="tag" não passa nas validações do W3C e por isso foi removido.
+
+## Código Fonte ##
+
+`Optimize` esta localizado em [inc/optimize.php](https://github.com/wpbrasil/odin/blob/master/inc/optimize.php)
