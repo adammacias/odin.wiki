@@ -8,7 +8,7 @@ Adicione a seguinte linha em seu `functions.php`
 require_once get_template_directory() . '/core/classes/class-theme-options.php';
 ```
 
-[![backTop](http://wpod.in/wp-content/uploads/2014/04/1396836708_icon-arrow-up-b.png)](#)  ## Criando Página: 
+## [![backTop](http://wpod.in/wp-content/uploads/2014/04/1396836708_icon-arrow-up-b.png)](#) Criando Página: ##
 
 Devemos instanciar a classe `Odin_Theme_Options`
 
