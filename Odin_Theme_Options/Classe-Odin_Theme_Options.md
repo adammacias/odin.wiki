@@ -8,7 +8,7 @@ Adicione a seguinte linha em seu `functions.php`
 require_once get_template_directory() . '/core/classes/class-theme-options.php';
 ```
 
-[![backTop](http://wpod.in/wp-content/uploads/2014/04/1396836708_icon-arrow-up-b.png)](#)  ## Criando Página: ##
+[![backTop](http://wpod.in/wp-content/uploads/2014/04/1396836708_icon-arrow-up-b.png)](#)  ## Criando Página: 
 
 Devemos instanciar a classe `Odin_Theme_Options`
 
@@ -20,7 +20,7 @@ $odin_theme_options = new Odin_Theme_Options(
 );
 ```
 
-[![backTop](http://wpod.in/wp-content/uploads/2014/04/1396836708_icon-arrow-up-b.png)](#)  ## Criando Abas: ##
+[![backTop](http://wpod.in/wp-content/uploads/2014/04/1396836708_icon-arrow-up-b.png)](#)  ## Criando Abas: 
 
 É possível criar quantas abas você quiser na página de opcões:
 
@@ -39,7 +39,7 @@ $odin_theme_options->set_tabs(
 );
 ```
 
-[![backTop](http://wpod.in/wp-content/uploads/2014/04/1396836708_icon-arrow-up-b.png)](#)  ## Criando campos na página ##
+[![backTop](http://wpod.in/wp-content/uploads/2014/04/1396836708_icon-arrow-up-b.png)](#)  ## Criando campos na página: 
 
 Utilize do `$set->fields` para criar todos os campos da página.
 
@@ -106,7 +106,7 @@ $odin_theme_options->set_fields(
 );
 ```
 
-[![backTop](http://wpod.in/wp-content/uploads/2014/04/1396836708_icon-arrow-up-b.png)](#)  ## Tipos de Campo ##
+[![backTop](http://wpod.in/wp-content/uploads/2014/04/1396836708_icon-arrow-up-b.png)](#)  ## Tipos de Campo: 
 
 ### text ###
 
@@ -336,7 +336,7 @@ array(
 )
 ```
 
-[![backTop](http://wpod.in/wp-content/uploads/2014/04/1396836708_icon-arrow-up-b.png)](#)  ## Utilizando os Campos: ##
+[![backTop](http://wpod.in/wp-content/uploads/2014/04/1396836708_icon-arrow-up-b.png)](#)  ## Utilizando os Campos: 
 
 Para utilizar as opções salvas em seu tema é necessário criar uma variável que irá armazenar todos os campos salvos na “aba”. Basta passar o id da aba da seguinte forma:
 
@@ -366,7 +366,7 @@ E depois chamar a opção usando:
 $odin_general_opts = new Odin_Options_Helper( 'odin_general', 'your_id_name' );
 ```
 
-## Exemplo Completo ##
+## Exemplo Completo 
 
 Veja exatamente como criar um metabox em seu tema (bônus campos do HTML5).
 
@@ -703,6 +703,6 @@ add_action( 'init', 'odin_theme_settings_example', 1 );
 
 ![Screenshot Theme Options](http://wpod.in/wp-content/uploads/2013/06/odin-theme-settings-1.png)
 
-[![backTop](http://wpod.in/wp-content/uploads/2014/04/1396836708_icon-arrow-up-b.png)](#)  ## Código Fonte ##
+[![backTop](http://wpod.in/wp-content/uploads/2014/04/1396836708_icon-arrow-up-b.png)](#)  ## Código Fonte: 
 
 ```Odin_Theme_Options``` esta localizado em [core/classes/class-theme-options.php](https://github.com/wpbrasil/odin/blob/master/core/classes/class-theme-options.php).
