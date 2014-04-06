@@ -1,6 +1,6 @@
 É possível construir uma página de *Opções do Tema* utilizando a classe `Odin_Theme_Options` que pode ser encontrada em `core/classes/class-theme-options.php`.
 
-## [![backTop](http://wpod.in/wp-content/uploads/2014/04/1396836708_icon-arrow-up-b.png)](#) Instalação: ##
+## Instalação: ##
 
 Adicione a seguinte linha em seu `functions.php`
 
@@ -8,7 +8,7 @@ Adicione a seguinte linha em seu `functions.php`
 require_once get_template_directory() . '/core/classes/class-theme-options.php';
 ```
 
-## [![backTop](http://wpod.in/wp-content/uploads/2014/04/1396836708_icon-arrow-up-b.png)](#) Criando Página: ##
+## Criando Página: ##
 
 Devemos instanciar a classe `Odin_Theme_Options`
 
@@ -20,7 +20,7 @@ $odin_theme_options = new Odin_Theme_Options(
 );
 ```
 
-## [![backTop](http://wpod.in/wp-content/uploads/2014/04/1396836708_icon-arrow-up-b.png)](#) Criando Abas: ##
+## Criando Abas: ##
 
 É possível criar quantas abas você quiser na página de opcões:
 
@@ -39,7 +39,7 @@ $odin_theme_options->set_tabs(
 );
 ```
 
-## [![backTop](http://wpod.in/wp-content/uploads/2014/04/1396836708_icon-arrow-up-b.png)](#) Criando campos na página: ##
+## Criando campos na página: ##
 
 Utilize do `$set->fields` para criar todos os campos da página.
 
@@ -106,7 +106,7 @@ $odin_theme_options->set_fields(
 );
 ```
 
-## [![backTop](http://wpod.in/wp-content/uploads/2014/04/1396836708_icon-arrow-up-b.png)](#) Tipos de Campo: ##
+## Tipos de Campo: ##
 
 ### text ###
 
@@ -336,7 +336,7 @@ array(
 )
 ```
 
-## [![backTop](http://wpod.in/wp-content/uploads/2014/04/1396836708_icon-arrow-up-b.png)](#) Utilizando os Campos: ##
+## Utilizando os Campos: ##
 
 Para utilizar as opções salvas em seu tema é necessário criar uma variável que irá armazenar todos os campos salvos na “aba”. Basta passar o id da aba da seguinte forma:
 
@@ -703,6 +703,6 @@ add_action( 'init', 'odin_theme_settings_example', 1 );
 
 ![Screenshot Theme Options](http://wpod.in/wp-content/uploads/2013/06/odin-theme-settings-1.png)
 
-## [![backTop](http://wpod.in/wp-content/uploads/2014/04/1396836708_icon-arrow-up-b.png)](#) Código Fonte: ##
+## Código Fonte: ##
 
 ```Odin_Theme_Options``` esta localizado em [core/classes/class-theme-options.php](https://github.com/wpbrasil/odin/blob/master/core/classes/class-theme-options.php).
