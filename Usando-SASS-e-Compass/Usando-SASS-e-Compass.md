@@ -3,6 +3,8 @@
 Toda a estrutura do Odin foi preparada para ser utilizada juntamente com o SASS e o Compass.
 Se você não tem o SASS e Compass instalado, leia o [Guia de instalação do Compass](http://compass-style.org/install/).
 
+Após concluir a instalação para rodar o Compass navegue até a pasta `/src/` e rode os comandos a partir dela.
+
 ## Compilando Arquivos: ##
 
 Compile todos os arquivos usando `compass compile` direto no terminal.
