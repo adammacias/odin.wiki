@@ -134,7 +134,7 @@ Estão disponível os seguintes shortcodes:
  * _expand_
  * _export_
  * _eye-close_
- * _eye-open
+ * _eye-open_
  * _facetime-video_
  * _fast-backward_
  * _fast-forward_
@@ -167,7 +167,7 @@ Estão disponível os seguintes shortcodes:
  * _header_
  * _headphones_
  * _heart_
- * _heart-empty
+ * _heart-empty_
  * _home_
  * _import_
  * _inbox_
@@ -206,7 +206,7 @@ Estão disponível os seguintes shortcodes:
  * _plus_
  * _plus-sign_
  * _print_
- * _pushpin
+ * _pushpin_
  * _qrcode_
  * _question-sign_
  * _random_
