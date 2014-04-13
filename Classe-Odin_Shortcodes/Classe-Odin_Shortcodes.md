@@ -447,7 +447,7 @@ Adiciona um `<br class="clear" />` no conteúdo para limpar o efeito do CSS floa
 ### QR Code: ###
 [Veja exemplos e o demo](http://wpod.in/demo/shortcodes/qr-codes/)
 
-Cria um QR Code utilizando o goqr.me.
+Cria um QR Code utilizando o [goqr.me](http://goqr.me/).
 
 ```
 [qrcode data="Text"]
