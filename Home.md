@@ -5,7 +5,7 @@
 * [Criando Metaboxes](https://github.com/wpbrasil/odin/wiki/Classe-Odin_Metabox)
 * [Criando formulários de contato](https://github.com/wpbrasil/odin/wiki/Classe-Odin_Contact_Form)
 * [Criando User Metas](https://github.com/wpbrasil/odin/wiki/Classe-Odin_User_Meta)
-* [Criando Opções para o Tema](http://wpod.in/pt-br/docs/criando-opcoes-para-tema/)
+* [Criando Opções para o Tema](https://github.com/wpbrasil/odin/wiki/Classe-Odin_Theme_Options)
 * [Usando Grunt.JS](https://github.com/wpbrasil/odin/wiki/Usando-o-GruntJS)
 * [Usando SASS e Compass](http://wpod.in/pt-br/docs/usando-sass-e-compass/)
 * [Personalizando o Admin](http://wpod.in/pt-br/docs/personalizando-o-admin/)
