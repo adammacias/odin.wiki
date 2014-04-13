@@ -82,12 +82,12 @@ Estão disponível os seguintes shortcodes:
 * type tipo do ícone, aceita os valores:
  * _adjust_
  * _align-center_
- * _align-justify
+ * _align-justify_
  * _align-left_
  * _align-right_
  * _arrow-down_
  * _arrow-left_
- * _arrow-right
+ * _arrow-right_
  * _arrow-up_
  * _asterisk_
  * _backward_
@@ -95,12 +95,12 @@ Estão disponível os seguintes shortcodes:
  * _barcode_
  * _bell_
  * _bold_
- * _book
+ * _book_
  * _bookmark_
  * _briefcase_
  * _bullhorn_
  * _calendar_
- * _camera
+ * _camera_
  * _certificate_
  * _check_
  * _chevron-down_
@@ -108,12 +108,12 @@ Estão disponível os seguintes shortcodes:
  * _chevron-right_
  * _chevron-up_
  * _circle-arrow-down_
- * _circle-arrow-left
+ * _circle-arrow-left_
  * _circle-arrow-right_
  * _circle-arrow-up_
  * _cloud_
  * _cloud-download_
- * _cloud-upload
+ * _cloud-upload_
  * _cog_
  * _collapse-down_
  * _collapse-up_
@@ -121,12 +121,12 @@ Estão disponível os seguintes shortcodes:
  * _compressed_
  * _copyright-mark_
  * _credit-card_
- * _cutlery
+ * _cutlery_
  * _dashboard_
  * _download_
  * _download-alt_
  * _earphone_
- * _edit
+ * _edit_
  * _eject_
  * _envelope_
  * _euro_
@@ -139,30 +139,30 @@ Estão disponível os seguintes shortcodes:
  * _fast-backward_
  * _fast-forward_
  * _file_
- * _film
+ * _film_
  * _filter_
  * _fire_
  * _flag_
  * _flash_
- * _floppy-disk
+ * _floppy-disk_
  * _floppy-open_
  * _floppy-remove_
  * _floppy-save_
- * _floppy-saved
+ * _floppy-saved_
  * _folder-close_
  * _folder-open_
  * _font_
  * _forward_
- * _fullscreen
+ * _fullscreen_
  * _gbp_
  * _gift_
  * _glass_
  * _globe_
- * _hand-down
+ * _hand-down_
  * _hand-left_
  * _hand-right_
  * _hand-up_
- * _hd-video
+ * _hd-video_
  * _hdd_
  * _header_
  * _headphones_
@@ -175,12 +175,12 @@ Estão disponível os seguintes shortcodes:
  * _indent-right_
  * _info-sign_
  * _italic_
- * _leaf
+ * _leaf_
  * _link_
  * _list_
  * _list-alt_
  * _lock_
- * _log-in
+ * _log-in_
  * _log-out_
  * _magnet_
  * _map-marker_
@@ -188,12 +188,12 @@ Estão disponível os seguintes shortcodes:
  * _minus-sign_
  * _move_
  * _music_
- * _new-window
+ * _new-window_
  * _off_
  * _ok_
  * _ok-circle_
  * _ok-sign_
- * _open
+ * _open_
  * _paperclip_
  * _pause_
  * _pencil_
@@ -201,7 +201,7 @@ Estão disponível os seguintes shortcodes:
  * _phone-alt_
  * _picture_
  * _plane_
- * _play
+ * _play_
  * _play-circle_
  * _plus_
  * _plus-sign_
@@ -214,12 +214,12 @@ Estão disponível os seguintes shortcodes:
  * _refresh_
  * _registration-mark_
  * _remove_
- * _remove-circle
+ * _remove-circle_
  * _remove-sign_
  * _repeat_
  * _resize-full_
  * _resize-horizontal_
- * _resize-small
+ * _resize-small_
  * _resize-vertical_
  * _retweet_
  * _road_
@@ -227,12 +227,12 @@ Estão disponível os seguintes shortcodes:
  * _saved_
  * _screenshot_
  * _sd-video_
- * _search
+ * _search_
  * _send_
  * _share_
  * _share-alt_
  * _shopping-cart_
- * _signal
+ * _signal_
  * _sort_
  * _sort-by-alphabet_
  * _sort-by-alphabet-alt_
@@ -240,45 +240,46 @@ Estão disponível os seguintes shortcodes:
  * _sort-by-attributes-alt_
  * _sort-by-order_
  * _sort-by-order-alt_
- * _sound-5-1
+ * _sound-5-1_
  * _sound-6-1_
  * _sound-7-1_
  * _sound-dolby_
- * _sound-stereo
+ * _sound-stereo_
  * _star_
  * _star-empty_
- * _stats
+ * _stats_
  * _step-backward_
  * _step-forward_
  * _stop_
  * _subtitles_
  * _tag_
  * _tags_
- * _tasks
- * _text-heigh_t
- * _text-wi_dth
+ * _tasks_
+ * _text-height_
+ * _text-width_
  * _th_
- * _th-large
+ * _th-large_
  * _th-list_
  * _thumbs-down_
- * _thumbs-up
+ * _thumbs-up_
  * _time_
  * _tint_
  * _tower_
  * _transfer_
  * _trash_
  * _tree-conifer_
- * _tree-deciduous
+ * _tree-deciduous_
  * _unchecked_
  * _upload_
  * _usd_
- * _user
+ * _user_
  * _volume-down_
  * _volume-off_
- * _volume-up 
+ * _volume-up_
  * _warning-sign_
  * _wrench_
- * _zoom-in e zoom-out._
+ * _zoom-in_
+ * _zoom-out_
 
 ### Wells: ###
 [Exemplos e Demo](http://wpod.in/demo/shortcodes/wells/)
