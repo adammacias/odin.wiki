@@ -25,7 +25,7 @@ Adiciona uma folha de estilos na tela de login. O logo customizado deverá estar
 
 `odin_admin_login_logo();`
 
-### Mudar URL da logo ### 
+### Mudar URL da logo ###
 
 Troca a URL do logo no login pelo URL do site.
 
