@@ -349,6 +349,9 @@ add_filter( 'odin_contact_form_mail_headers_contact_form', 'odin_contact_form_he
 Formulário simples com os campos **Nome**, **E-Mail** e **Mensagem**:
 
 ```php
+require_once get_template_directory() . '/core/classes/abstracts/abstract-front-end-form.php';
+require_once get_template_directory() . '/core/classes/class-contact-form.php';
+
 function odin_contact_form() {
 
     $form = new Odin_Contact_Form(
