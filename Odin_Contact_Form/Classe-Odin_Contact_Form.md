@@ -22,6 +22,8 @@ function odin_contact_form() {
         'eu@email.com', // E-mail do destinatário.
         array( 'vc@email.com', 'tu@email.com' ), // array com e-mails que receberão cópia.
         array( 'alguem@email.com' ) // array com e-mails que receberão cópia oculta.
+        // array( 'class' => 'form' ) // array com atributos para o formulário.
+        // 'file' // string com método que será enviado o anexo, no caso 'file' como anexo e 'url' para enviar links.
     );
     return $form;
 }
@@ -390,6 +392,12 @@ function odin_contact_form() {
                             'placeholder' => __( 'Digite a sua mensagem' )
                         ),
                     ),
+                    array(
+                        'id'          => 'sender_file', // Required
+                        'label'       => __( 'Arquivo', 'odin' ), // Required
+                        'type'        => 'file', // Required
+                        'required'    => true, // Optional (bool)
+                    )
                 )
             )
         )
