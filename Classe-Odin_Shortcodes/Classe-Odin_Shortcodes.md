@@ -71,7 +71,7 @@ Estão disponível os seguintes shortcodes:
 [badge]123[/badge]
 ```
 
-### Ícones: ###
+### Icons: ###
 [Exemplos e Demo](http://wpod.in/demo/shortcodes/icons/)
 
 ```
