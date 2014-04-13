@@ -8,7 +8,7 @@
  * [Alertas](#wiki-alertas)
  * [Etiquetas](#wiki-etiquetas)
  * [Badges](#wiki-badges)
- * [Ícones](#wiki-ícones)
+ * [Icons](#wiki-icons)
  * [Wells](#wiki-wells)
  * [Tabelas](#wiki-tabelas)
  * [Grids](#wiki-grids)
