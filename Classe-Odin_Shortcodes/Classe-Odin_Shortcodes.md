@@ -6,13 +6,14 @@ Adicione a seguinte linha em seu `functions.php`
 require_once get_template_directory() . '/core/classes/class-shortcodes.php';
 ```
 
-## Como usar: ##
+## Bootstrap Shortcodes: ##
 
-No Odin já temos vários shortcodes prontos que utilizam as funcionalidades do Twitter Bootstrap 2.0, é importante que você esteja utilizando o Bootstrap para que os shortcodes funcione como foram feitos ou você deve personalizar as classes de CSS para que isso seja possível.
+O Odin possui o [Bootstrap 3](http://getbootstrap.com) implementado. Preparamos shortcodes com os principais componentes do bootstrap para facilitar o desenvolvimento.
 
-## Shortcodes: ##
+Caso não conheça os componentes em questão, visite a [documentação do Bootstrap](http://getbootstrap.com/getting-started/) para ter uma explicação detalhada sobre cada um deles.
 
-Estão disponível os seguintes shortcodes:
+Também é possível utilizar os shortcodes sem o bootsrap, mas lembre-se que neste caso **você precisará implementar as classes do CSS** manualmente.
+
 
 ### Botões ###
 [Veja exemplos e o demo](http://wpod.in/demo/shortcodes/buttons/)
@@ -416,6 +417,8 @@ Cria um QR Code utilizando o goqr.me.
 * `size` define o tamanho do QR Code, o padrão é _150x150_.
 * `title` configura um título para a imagem do QR Code.
 
+## Google Shortcodes ##
+
 ### Mapas: ###
 [Veja exemplos e o demo](http://wpod.in/demo/shortcodes/maps/)
 
@@ -444,6 +447,8 @@ Cria um QR Code utilizando o goqr.me.
 * `hidecontrols` campo booleano que desativa os controles do mapa, o padrão é _false_.
 * `scale` campo booleano que desativa a escala do mapa, o padrão é _false_.
 * `scrollwheel` opção booleana que ativa ou desativa o scroll do mouse para dar zoom no mata, o padrão é _true_.
+
+## Helpers ##
 
 ### Clear: ###
 Adiciona um <br class="clear" /> no conteúdo para limpar o efeito do CSS float.

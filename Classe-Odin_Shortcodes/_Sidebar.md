@@ -1,8 +1,7 @@
 **Índice:**
 
 * [Instalação](#wiki-instalação)
-* [Como Usar](#wiki-como-usar)
-* Bootstrap Shortcodes
+* [Bootstrap Shortcodes](#wiki-bootstrap-shortcodes)
  * [Botoões](#wiki-botões)
  * [Grupo de Botões](#wiki-grupo-de-botões)
  * [Alertas](#wiki-alertas)
@@ -18,7 +17,7 @@
  * [Accordion](#wiki-accordion)
  * [Tooltips](#wiki-tooltips)
 * [QR Code](#wiki-qr-code)
-* Google
+* [Google Shortcodes](#wiki-google-shortcodes)
  * [Mapas](#wiki-mapas)
-* Helpers
+* [Helpers](#wiki-helpers)
  * [Clear](#wiki-clear)
