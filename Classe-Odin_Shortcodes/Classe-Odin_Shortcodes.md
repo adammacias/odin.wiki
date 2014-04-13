@@ -15,7 +15,7 @@ No Odin já temos vários shortcodes prontos que utilizam as funcionalidades do 
 Estão disponível os seguintes shortcodes:
 
 ### Botões ###
-[Exemplos e Demo](http://wpod.in/demo/shortcodes/buttons/)
+[Veja exemplos e o demo](http://wpod.in/demo/shortcodes/buttons/)
 
 ```
 [button]Text[/button]
@@ -32,7 +32,7 @@ Estão disponível os seguintes shortcodes:
 **Exemplo:**
 
 ### Grupo de botões ###
-[Exemplos e Demo](http://wpod.in/demo/shortcodes/button-groups/)
+[Veja exemplos e o demo](http://wpod.in/demo/shortcodes/button-groups/)
 
 ```
 [button_group][button]Text[/button][button]Text[/button][/button_group]
@@ -44,7 +44,7 @@ Estão disponível os seguintes shortcodes:
 * `justified` faz com que o tamanho dos botões ocupem toda a área na horizontal, é booleano, aceita _true_.
 
 ### Alertas: ###
-[Exemplos e Demo](http://wpod.in/demo/shortcodes/alerts/)
+[Veja exemplos e o demo](http://wpod.in/demo/shortcodes/alerts/)
 
 ```
 [alert]Message[/alert]
@@ -55,7 +55,7 @@ Estão disponível os seguintes shortcodes:
 * `close` adiciona um botão para fechar o alerta, é booleano, aceita _true_.
 
 ### Etiquetas: ###
-[Exemplos e Demo](http://wpod.in/demo/shortcodes/labels/)
+[Veja exemplos e o demo](http://wpod.in/demo/shortcodes/labels/)
 
 ```
 [label]Message[/label]
@@ -65,14 +65,14 @@ Estão disponível os seguintes shortcodes:
 * `type` tipo do label, aceita os valores: _default_, _primary_, _success_, _info_, _warning_ e _danger_.
 
 ### Badges: ###
-[Exemplos e Demo](http://wpod.in/demo/shortcodes/badges/)
+[Veja exemplos e o demo](http://wpod.in/demo/shortcodes/badges/)
 
 ```
 [badge]123[/badge]
 ```
 
 ### Icons: ###
-[Exemplos e Demo](http://wpod.in/demo/shortcodes/icons/)
+[Veja exemplos e o demo](http://wpod.in/demo/shortcodes/icons/)
 
 ```
 [icon]
@@ -282,7 +282,7 @@ Estão disponível os seguintes shortcodes:
  * _zoom-out_
 
 ### Wells: ###
-[Exemplos e Demo](http://wpod.in/demo/shortcodes/wells/)
+[Veja exemplos e o demo](http://wpod.in/demo/shortcodes/wells/)
 
 ```
 [well]Content[/well]
@@ -292,7 +292,7 @@ Estão disponível os seguintes shortcodes:
 * `size` define o tamanho dos botões, aceita os valores: _lg_ e _sm_.
 
 ### Tabelas: ###
-[Exemplos e Demo](http://wpod.in/demo/shortcodes/tables/)
+[Veja exemplos e o demo](http://wpod.in/demo/shortcodes/tables/)
 
 ```
 [table cols="#,Table heading" rows="1,Table cell"]
@@ -305,7 +305,7 @@ Estão disponível os seguintes shortcodes:
 * `rows` lista de linhas de cada coluna separado por | (pipe) e cada item de lista separado por , (virgula)
 
 ### Grids: ###
-[Exemplos e Demo](http://wpod.in/demo/shortcodes/grids/)
+[Veja exemplos e o demo](http://wpod.in/demo/shortcodes/grids/)
 
 ```
 row]
@@ -320,7 +320,7 @@ row]
  * `class` recebe classes de grids do Twitter Bootstrap
 
 ### Progress Bar: ###
-[Exemplos e Demo](http://wpod.in/demo/shortcodes/progress-bar/)
+[Veja exemplos e o demo](http://wpod.in/demo/shortcodes/progress-bar/)
 
 ```
 [progress]
@@ -334,7 +334,7 @@ row]
 * `min` define o valor mínimo de preenchimento da barra, o padrão é _0_.
 
 ### Painéis: ###
-[Exemplos e Demo](http://wpod.in/demo/shortcodes/panels/)
+[Veja exemplos e o demo](http://wpod.in/demo/shortcodes/panels/)
 
 ```
 [panel][panel_body]Content[/panel_body][/panel]
@@ -345,7 +345,7 @@ row]
  * `type` define o tipo de painel, aceita os valores: _default_, _primary_, _success_, _info_, -warning_ e _danger_.
 
 ### Abas: ###
-[Exemplos e Demo](http://wpod.in/demo/shortcodes/tabs/)
+[Veja exemplos e o demo](http://wpod.in/demo/shortcodes/tabs/)
 
 ```
 [tabs]
@@ -368,7 +368,7 @@ Content
  * `active` campo booleano que define qual conteúdo de aba será marcada como ativo.
 
 ### Accordion: ###
-[Exemplos e Demo](http://wpod.in/demo/shortcodes/accordions-collapses/)
+[Veja exemplos e o demo](http://wpod.in/demo/shortcodes/accordions-collapses/)
 
 ```
 [accordions id="my-accordion"]
@@ -391,7 +391,7 @@ Content
  * `active` campo booleano que define qual aba será marcada como ativa
 
 ### Tooltips: ###
-[Exemplos e Demo](http://wpod.in/demo/shortcodes/tooltips/)
+[Veja exemplos e o demo](http://wpod.in/demo/shortcodes/tooltips/)
 
 ```
 [tooltip title="Text"]Content[/tooltip]
@@ -403,7 +403,7 @@ Content
 * `direction` define a posição que o tooltip irá aparecer, aceita os valores: _top_, _right_, _left_ e _bottom_, o _padrão_ e _top_.
 
 ### QR Code: ###
-[Exemplos e Demo](http://wpod.in/demo/shortcodes/qr-codes/)
+[Veja exemplos e o demo](http://wpod.in/demo/shortcodes/qr-codes/)
 
 Cria um QR Code utilizando o goqr.me.
 
@@ -417,7 +417,7 @@ Cria um QR Code utilizando o goqr.me.
 * `title` configura um título para a imagem do QR Code.
 
 ### Mapas: ###
-[Exemplos e Demo](http://wpod.in/demo/shortcodes/maps/)
+[Veja exemplos e o demo](http://wpod.in/demo/shortcodes/maps/)
 
 ```
 [map]
