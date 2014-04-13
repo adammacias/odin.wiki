@@ -403,19 +403,6 @@ Content
 * `link` define o link/URL do tooltip, o padrão é _#_.
 * `direction` define a posição que o tooltip irá aparecer, aceita os valores: _top_, _right_, _left_ e _bottom_, o _padrão_ e _top_.
 
-### QR Code: ###
-[Veja exemplos e o demo](http://wpod.in/demo/shortcodes/qr-codes/)
-
-Cria um QR Code utilizando o goqr.me.
-
-```
-[qrcode data="Text"]
-```
-
-**Parametros:**
-* `data` define o conteúdo que será usado para criar o QR Code, podendo ser um texto ou até mesmo um link.
-* `size` define o tamanho do QR Code, o padrão é _150x150_.
-* `title` configura um título para a imagem do QR Code.
 
 ## Google Shortcodes ##
 
@@ -457,8 +444,20 @@ Adiciona um <br class="clear" /> no conteúdo para limpar o efeito do CSS float.
 [clear]
 ```
 
+### QR Code: ###
+[Veja exemplos e o demo](http://wpod.in/demo/shortcodes/qr-codes/)
 
+Cria um QR Code utilizando o goqr.me.
 
-### Código fonte: ###
+```
+[qrcode data="Text"]
+```
+
+**Parametros:**
+* `data` define o conteúdo que será usado para criar o QR Code, podendo ser um texto ou até mesmo um link.
+* `size` define o tamanho do QR Code, o padrão é _150x150_.
+* `title` configura um título para a imagem do QR Code.
+
+## Código fonte: ##
 
 `Odin_Shortcodes` esta localizado em [core/classes/class-shortcodes.php.](https://github.com/wpbrasil/odin/blob/master/core/classes/class-shortcodes.php)
