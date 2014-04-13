@@ -309,7 +309,7 @@ Também é possível utilizar os shortcodes sem o bootsrap, mas lembre-se que ne
 [Veja exemplos e o demo](http://wpod.in/demo/shortcodes/grids/)
 
 ```
-row]
+[row]
 [col class="col-md-6"]Content left[/col]
 [col class="col-md-6"]Content right[/col]
 [/row]
