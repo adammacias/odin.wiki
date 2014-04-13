@@ -438,7 +438,7 @@ Content
 ## Helpers ##
 
 ### Clear: ###
-Adiciona um <br class="clear" /> no conteúdo para limpar o efeito do CSS float.
+Adiciona um `<br class="clear" />` no conteúdo para limpar o efeito do CSS float.
 
 ```
 [clear]
