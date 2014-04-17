@@ -18,7 +18,7 @@
  * [upload](#wiki-upload)
  * [color](#wiki-color)  
 * [Utilizando os Campos](#wiki-utilizando-os-campos)
- * [Utilizando Odin_Options_Helper](#wiki-utilizando-odin_options_helpers)
+ * [Utilizando Odin_Options_Helper](#wiki-utilizando-odin_options_helper)
 * [Exemplo Completo](#wiki-exemplo-completo)
 * [Codigo Fonte](#wiki-código-fonte)
 
