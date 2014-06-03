@@ -16,7 +16,7 @@ Você deve instanciar a classe para criar o *metabox* da seguinte forma:
 $videos_metabox = new Odin_Metabox(
     'videos', // Slug/ID do Metabox (obrigatório)
     'Videos Configurações', // Nome do Metabox  (obrigatório)
-    'post', // Slug do Post Type (opcional)
+    'post', // Slug do Post Type, sendo possível enviar apenas um valor ou um array com vários (opcional)
     'normal', // Contexto (opções: normal, advanced, ou side) (opcional)
     'high' // Prioridade (opções: high, core, default ou low) (opcional)
 );
