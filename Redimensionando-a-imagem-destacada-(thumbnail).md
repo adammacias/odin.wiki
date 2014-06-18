@@ -12,7 +12,7 @@ Adicione a seguinte linha no functions.php do seu tema:
 require_once get_template_directory() . '/core/classes/class-thumbnail-resizer.php';
 ```
 
-## Como usar ##
+## Argumentos aceitos ##
 
 A função necessita receber os seguintes argumentos:
 
@@ -21,6 +21,8 @@ A função necessita receber os seguintes argumentos:
 * `$alt` (string) Texto alternativo da imagem (atributo `alt` da tag `img`).
 * `$crop` (bool) Tipo de corte (`true` = Corte seco ou `false` = Corte proporcional).
 * `$class` (string) Classe customizada a inserir na imagem (atributo `class` da tag `img`). Não é obrigatório.
+
+## Como usar ##
 
 ```php
 echo odin_thumbnail( 800, 300, 'Meu texto alternativo', true, 'minha-classe' );
