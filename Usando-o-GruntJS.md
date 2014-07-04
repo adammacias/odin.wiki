@@ -6,7 +6,7 @@
 
 Gruntjs é um automatizador de tarefas. No Odin você pode utilizá-lo para fazer deploy do seu site, minificar imagens, compilar CSS e etc.
 
-Caso você queria conhecer um pouco mais sobre o Grunt veja este artigo da [Volts](http://www.voltsdigital.com.br/labs/gruntjs-por-onde-comecar/)
+Caso você queira conhecer um pouco mais sobre o Grunt, veja este artigo da [Volts](http://www.voltsdigital.com.br/labs/gruntjs-por-onde-comecar/)
 
 
 
