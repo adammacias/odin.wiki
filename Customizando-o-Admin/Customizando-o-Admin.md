@@ -52,4 +52,4 @@ Remove os seguintes widgets do Dashboard:
 `odin_admin_remove_dashboard_widgets();`
 
 ## Código fonte ##
-Customizando_o_Admin esta localizado em [`inc/admin.php`](https://github.com/wpbrasil/odin/blob/master/inc/admin.php).
+Odin_Contact_Form esta localizado em [`inc/admin.php`](https://github.com/wpbrasil/odin/blob/master/inc/admin.php).
