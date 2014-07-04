@@ -1,7 +1,5 @@
 Você não precisa mais utilizar plugins para criar formulários de contato no Odin. Utilize a classe _Odin_Contact_Form_ que será capaz de gerar o formulário utilizando `wp_mail()` e ainda validar os campos por HTML5 e PHP antes deles serem enviados por e-mail.
 
-***Atenção: No momento não é possível ainda anexar arquivos. Isso será possível na versão 2.3.0 do Odin!***
-
 ## Instalação: ##
 
 Adicione as seguintes linhas em seu `functions.php`:
