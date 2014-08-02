@@ -310,13 +310,17 @@ Exemplo para pegar o valor do *Metabox* `your_id_name` dentro de um loop:
 
 ## Actions da classe ##
 
-Nesta classe temos 3 actions que são:
+Nesta classe temos 7 actions que são:
+* odin_metabox_container_before_SLUG
+* [odin_metabox_wrap_before_SLUG](#wiki-odin_metabox_wrap_before_slug)
+* odin_metabox_field_title_SLUG
+* odin_metabox_field_before_SLUG
+* odin_metabox_field_after__SLUG
+* [odin_metabox_wrap_after_SLUG](#wiki-odin_metabox_wrap_after_slug)
+* odin_metabox_container_after_
 
-* [odin_metabox_table_before_SLUG](#wiki-odin_metabox_table_before_slug)
-* [odin_metabox_table_after_SLUG](#wiki-odin_metabox_table_after_slug)
-* [odin_metabox_field_SLUG](#wiki-odin_metabox_field_slug)
 
-#### odin_metabox_table_before_SLUG ####
+#### odin_metabox_wrap_before_SLUG ####
 
 Este action funciona antes da tabela que exibe os campos que foram configurados para o Metabox.
 Você deve trocar o SLUG pelo Slug/ID do Metabox.
@@ -325,20 +329,20 @@ Exemplo:
 
 ```php
 /**
- * Exemplo do action odin_metabox_table_before_SLUG
+ * Exemplo do action odin_metabox_wrap_before_SLUG
  *
  * @param  int    $post_id ID do post.
  *
  * @return string          Mensagem.
  */
-function odin_custom_metabox_table_before_video( $post_id ) {
+function odin_metabox_wrap_before_video( $post_id ) {
     echo '<p>' . __( 'Olá mundo, aqui é o começo da tabela', 'odin' ) . '</p>';
 }
 
-add_action( 'odin_metabox_table_before_video', 'odin_custom_metabox_table_before_video' );
+add_action( 'odin_metabox_wrap_before_video', 'odin_custom_metabox_wrap_before_video' );
 ```
 
-#### odin_metabox_table_after_SLUG ####
+#### odin_metabox_wrap_after_SLUG ####
 
 Este action funciona depois da tabela que exibe os campos que foram configurados para o Metabox.
 Você deve trocar o SLUG pelo Slug/ID do Metabox.
@@ -347,17 +351,17 @@ Exemplo:
 
 ```php
 /**
- * Exemplo do action odin_metabox_table_after_SLUG
+ * Exemplo do action odin_metabox_wrap_after_SLUG
  *
  * @param  int    $post_id ID do post.
  *
  * @return string          Mensagem.
  */
-function odin_custom_metabox_table_after_video( $post_id ) {
+function odin_custom_metabox_wrap_after_video( $post_id ) {
     echo '<p>' . __( 'Olá mundo, aqui é o final da tabela', 'odin' ) . '</p>';
 }
 
-add_action( 'odin_metabox_table_after_video', 'odin_custom_metabox_table_after_video' );
+add_action( 'odin_metabox_wrap_after_video', 'odin_custom_metabox_wrap_after_video' );
 ```
 
 #### odin_metabox_field_SLUG ####
