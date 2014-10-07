@@ -21,7 +21,7 @@ Remove o texto do rodapé do admin colocando no lugar o ano corrente e o nome do
 ## Tela do Admin ##
 
 ### Mudar logo ###
-Adiciona uma folha de estilos na tela de login. O logo customizado deverá estar dentro de `inc/images/` no lugar de **logo-login.png**.
+Adiciona uma folha de estilos na tela de login. O logo customizado deverá estar dentro de `inc/assets/images/` no lugar de **logo-login.png**.
 
 `odin_admin_login_logo();`
 
