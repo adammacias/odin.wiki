@@ -21,7 +21,7 @@ Remove o texto do rodapé do admin colocando no lugar o ano corrente e o nome do
 ## Tela do Admin ##
 
 ### Mudar logo ###
-Adicionar o arquivo do **logo-login.png** na pasta `inc/assets/images/`. O tamanho padrão é 80 x 80 px. Caso sua logo possua tamanho diferente, basta editar o arquivo custom-admin.css localizado na pasta `inc/assets/css/`. Você deve editar as linhas 7, 8 e 9.
+Adicionar o arquivo do **logo-login.png** na pasta `inc/assets/images/`. O tamanho padrão é 80 x 80 px. Caso sua logo possua tamanho diferente, basta editar o arquivo **custom-admin.css** localizado na pasta `inc/assets/css/`. Você deve editar as linhas 7, 8 e 9.
 
 ### Mudar URL da logo ###
 
