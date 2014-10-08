@@ -21,9 +21,7 @@ Remove o texto do rodapé do admin colocando no lugar o ano corrente e o nome do
 ## Tela do Admin ##
 
 ### Mudar logo ###
-Adiciona uma folha de estilos na tela de login. O logo customizado deverá estar dentro de `inc/assets/images/` no lugar de **logo-login.png**.
-
-`odin_admin_login_logo();`
+Adicionar o arquivo do **logo-login.png** na pasta `inc/assets/images/`. O tamanho padrão é 80 x 80 px. Caso sua logo possua tamanho diferente, basta editar o arquivo custom-admin.css localizado na pasta `inc/assets/css/`. Você deve editar as linhas 7, 8 e 9.
 
 ### Mudar URL da logo ###
 
