@@ -709,7 +709,7 @@ add_action( 'init', 'video_metabox_example', 1 );
 
 ## Screenshot ##
 
-![Metabox](http://wpod.in/wp-content/uploads/2013/06/odin-metabox-v2.png)
+![odin_metabox](https://cloud.githubusercontent.com/assets/1139893/4895898/a37701da-63f1-11e4-8fde-aa80b2df424e.png)
 
 ## Código fonte: ##
 
