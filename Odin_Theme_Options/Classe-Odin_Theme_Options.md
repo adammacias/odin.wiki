@@ -701,7 +701,9 @@ add_action( 'init', 'odin_theme_settings_example', 1 );
 
 **Resultado:**
 
-![Screenshot Theme Options](http://wpod.in/wp-content/uploads/2013/06/odin-theme-settings-1.png)
+![page-odin-settings](https://cloud.githubusercontent.com/assets/1139893/4895776/3b3b8de4-63f0-11e4-90ad-92e28eac36ca.png)
+
+![page-odin-settings-2](https://cloud.githubusercontent.com/assets/1139893/4895777/3b5b019c-63f0-11e4-9a26-f0e8f6d9068f.png)
 
 ## Código Fonte: ##
 
