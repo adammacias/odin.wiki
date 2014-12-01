@@ -16,7 +16,7 @@ Também é possível utilizar os shortcodes sem o bootsrap, mas lembre-se que ne
 
 
 ### Botões ###
-[Veja exemplos e o demo](http://wpod.in/demo/shortcodes/buttons/)
+[Veja exemplos e o demo](http://demo.wpod.in/shortcodes/buttons/)
 
 ```
 [button]Text[/button]
@@ -33,7 +33,7 @@ Também é possível utilizar os shortcodes sem o bootsrap, mas lembre-se que ne
 **Exemplo:**
 
 ### Grupo de botões ###
-[Veja exemplos e o demo](http://wpod.in/demo/shortcodes/button-groups/)
+[Veja exemplos e o demo](http://demo.wpod.in/shortcodes/button-groups/)
 
 ```
 [button_group][button]Text[/button][button]Text[/button][/button_group]
@@ -45,7 +45,7 @@ Também é possível utilizar os shortcodes sem o bootsrap, mas lembre-se que ne
 * `justified` faz com que o tamanho dos botões ocupem toda a área na horizontal, é booleano, aceita `true`.
 
 ### Alertas: ###
-[Veja exemplos e o demo](http://wpod.in/demo/shortcodes/alerts/)
+[Veja exemplos e o demo](http://demo.wpod.in/shortcodes/alerts/)
 
 ```
 [alert]Message[/alert]
@@ -56,7 +56,7 @@ Também é possível utilizar os shortcodes sem o bootsrap, mas lembre-se que ne
 * `close` adiciona um botão para fechar o alerta, é booleano, aceita `true`.
 
 ### Etiquetas: ###
-[Veja exemplos e o demo](http://wpod.in/demo/shortcodes/labels/)
+[Veja exemplos e o demo](http://demo.wpod.in/shortcodes/labels/)
 
 ```
 [label]Message[/label]
@@ -66,14 +66,14 @@ Também é possível utilizar os shortcodes sem o bootsrap, mas lembre-se que ne
 * `type` tipo do label, aceita os valores: `default`, `primary`, `success`, `info`, `warning` e `danger`.
 
 ### Badges: ###
-[Veja exemplos e o demo](http://wpod.in/demo/shortcodes/badges/)
+[Veja exemplos e o demo](http://demo.wpod.in/shortcodes/badges/)
 
 ```
 [badge]123[/badge]
 ```
 
 ### Icons: ###
-[Veja exemplos e o demo](http://wpod.in/demo/shortcodes/icons/)
+[Veja exemplos e o demo](http://demo.wpod.in/shortcodes/icons/)
 
 ```
 [icon]
@@ -283,7 +283,7 @@ Também é possível utilizar os shortcodes sem o bootsrap, mas lembre-se que ne
  * `zoom-out`
 
 ### Wells: ###
-[Veja exemplos e o demo](http://wpod.in/demo/shortcodes/wells/)
+[Veja exemplos e o demo](http://demo.wpod.in/shortcodes/wells/)
 
 ```
 [well]Content[/well]
@@ -293,7 +293,7 @@ Também é possível utilizar os shortcodes sem o bootsrap, mas lembre-se que ne
 * `size` define o tamanho dos botões, aceita os valores: `lg` e `sm`.
 
 ### Tabelas: ###
-[Veja exemplos e o demo](http://wpod.in/demo/shortcodes/tables/)
+[Veja exemplos e o demo](http://demo.wpod.in/shortcodes/tables/)
 
 ```
 [table cols="#,Table heading" rows="1,Table cell"]
@@ -306,7 +306,7 @@ Também é possível utilizar os shortcodes sem o bootsrap, mas lembre-se que ne
 * `rows` lista de linhas de cada coluna separado por `|` (pipe) e cada item de lista separado por `,` (virgula)
 
 ### Grids: ###
-[Veja exemplos e o demo](http://wpod.in/demo/shortcodes/grids/)
+[Veja exemplos e o demo](http://demo.wpod.in/shortcodes/grids/)
 
 ```
 [row]
@@ -321,7 +321,7 @@ Também é possível utilizar os shortcodes sem o bootsrap, mas lembre-se que ne
  * `class` recebe classes de grids do Twitter Bootstrap
 
 ### Progress Bar: ###
-[Veja exemplos e o demo](http://wpod.in/demo/shortcodes/progress-bar/)
+[Veja exemplos e o demo](http://demo.wpod.in/shortcodes/progress-bar/)
 
 ```
 [progress]
@@ -335,7 +335,7 @@ Também é possível utilizar os shortcodes sem o bootsrap, mas lembre-se que ne
 * `min` define o valor mínimo de preenchimento da barra, o padrão é `0`.
 
 ### Painéis: ###
-[Veja exemplos e o demo](http://wpod.in/demo/shortcodes/panels/)
+[Veja exemplos e o demo](http://demo.wpod.in/shortcodes/panels/)
 
 ```
 [panel][panel_body]Content[/panel_body][/panel]
@@ -346,7 +346,7 @@ Também é possível utilizar os shortcodes sem o bootsrap, mas lembre-se que ne
  * `type` define o tipo de painel, aceita os valores: `default`, `primary`, `success`, `info`, `warning` e `danger`.
 
 ### Abas: ###
-[Veja exemplos e o demo](http://wpod.in/demo/shortcodes/tabs/)
+[Veja exemplos e o demo](http://demo.wpod.in/shortcodes/tabs/)
 
 ```
 [tabs]
@@ -369,7 +369,7 @@ Content
  * `active` campo booleano que define qual conteúdo de aba será marcada como ativo.
 
 ### Accordion: ###
-[Veja exemplos e o demo](http://wpod.in/demo/shortcodes/accordions-collapses/)
+[Veja exemplos e o demo](http://demo.wpod.in/shortcodes/accordions-collapses/)
 
 ```
 [accordions id="my-accordion"]
@@ -392,7 +392,7 @@ Content
  * `active` campo booleano que define qual aba será marcada como ativa
 
 ### Tooltips: ###
-[Veja exemplos e o demo](http://wpod.in/demo/shortcodes/tooltips/)
+[Veja exemplos e o demo](http://demo.wpod.in/shortcodes/tooltips/)
 
 ```
 [tooltip title="Text"]Content[/tooltip]
@@ -407,7 +407,7 @@ Content
 ## Google Shortcodes ##
 
 ### Mapas: ###
-[Veja exemplos e o demo](http://wpod.in/demo/shortcodes/maps/)
+[Veja exemplos e o demo](http://demo.wpod.in/shortcodes/maps/)
 
 ```
 [map]
@@ -445,7 +445,7 @@ Adiciona um `<br class="clear" />` no conteúdo para limpar o efeito do CSS floa
 ```
 
 ### QR Code: ###
-[Veja exemplos e o demo](http://wpod.in/demo/shortcodes/qr-codes/)
+[Veja exemplos e o demo](http://demo.wpod.in/shortcodes/qr-codes/)
 
 Cria um QR Code utilizando o [goqr.me](http://goqr.me/).
 
