@@ -23,7 +23,6 @@ Com apenas isso é possível criar um Post Type que irá ter os seguintes argume
 
 ```php
 $args = array(
-    'labels'              => $labels,
     'hierarchical'        => false,
     'supports'            => array( 'title', 'editor', 'thumbnail', 'comments', 'revisions' ),
     'public'              => true,
