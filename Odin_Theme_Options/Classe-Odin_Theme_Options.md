@@ -86,7 +86,7 @@ $odin_theme_options->set_fields(
                 )
             )
         ),
-        'adsense_top_section' => array( // Segunda sessão para a aba odin_adsense
+        'adsense_bottom_section' => array( // Segunda sessão para a aba odin_adsense
             'tab'   => 'odin_adsense',
             'title' => __( 'Adsense Blocks Posts', 'odin' ),
             'options' => array(
