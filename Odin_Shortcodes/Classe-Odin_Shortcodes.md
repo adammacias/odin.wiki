@@ -76,7 +76,7 @@ Também é possível utilizar os shortcodes sem o bootsrap, mas lembre-se que ne
 [Veja exemplos e o demo](http://demo.wpod.in/shortcodes/icons/)
 
 ```
-[icon]
+[icon type="adjust"]
 ```
 
 **Parametros:**
