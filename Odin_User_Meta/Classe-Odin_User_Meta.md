@@ -274,7 +274,7 @@ array(
 
 #### title ####
 
-Cria um campo vazio que possui apenas título (serve para cria uma espécie de sessão dentro dos User Metas).
+Cria um campo vazio que possui apenas título (serve para criar uma espécie de seção dentro dos User Metas).
 
 ```php
 array(
