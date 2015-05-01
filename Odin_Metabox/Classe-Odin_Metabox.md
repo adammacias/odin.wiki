@@ -277,7 +277,7 @@ array(
 
 #### title ####
 
-Cria um campo vazio que possui apenas título (serve para cria uma espécie de sessão dentro do Metabox).
+Cria um campo vazio que possui apenas título (serve para criar uma espécie de seção dentro do Metabox).
 
 ```php
 array(
