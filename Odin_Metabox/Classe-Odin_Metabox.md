@@ -539,6 +539,17 @@ function video_metabox_example() {
                 'default'     => '#ffffff', // Optional (color in hex)
                 'description' => __( 'Color field description', 'odin' ), // Optional
             ),
+            // Generic input field.
+            array(
+                'id'          => 'test_input_generic', // Required
+                'label'       => __( 'Test Input', 'odin' ), // Required
+                'type'        => 'some_type_input', // Required
+                // 'default'  => 'Default text', // Optional
+                'description' => __( 'Textaera field description', 'odin' ), // Optional
+                'attributes'  => array( // Optional (html input elements)
+
+                )
+            ),
             // Separator.
             array(
                 'id'   => 'separator1', // Obrigatório
