@@ -307,7 +307,19 @@ Exemplo para pegar o valor do *Metabox* `your_id_name` dentro de um loop:
 ```php
 <?php get_post_meta( $post->ID,'your_id_name', true ); ?>
 ```
-
+## Adicionando um campo como uma coluna no post type: ##
+É possível transformar um campo numa coluna do post type utilizando o atributo **add_column**, veja um exemplo abaixo:
+```php
+array(
+    'id'          => 'test_text', // Obrigatório
+    'label'       => __( 'Test Text', 'odin' ), // Obrigatório
+    'type'        => 'text', // Obrigatório
+    'description' => __( 'Descrition Example', 'odin' ), // Opcional
+    'add_column'  => true,
+)
+```
+Esse exemplo acima vai gerar a seguinte coluna:
+![](http://i.imgur.com/tqBVmVn.png)
 ## Actions da classe ##
 
 Nesta classe temos 7 actions que são:
