@@ -9,7 +9,7 @@ require_once get_template_directory() . '/core/classes/class-post-status.php';
 
 ## Criando um Post Status: ##
 
-Devemos instanciar a classe para criar Post Status:
+Devemos instanciar a classe para criar os Post Status:
 ```php
 $args = array(
     'applied_label' 		=> 'Archive',
