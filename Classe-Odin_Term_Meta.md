@@ -1,4 +1,4 @@
-No Odin é possível criar campos para a página de adicionar e editar termos de qualquer taxonomia. Veja abaixo como utilizar e quais campos estão disponíveis.
+No Odin é possível criar campos para a telas de adicionar e editar termos de qualquer taxonomia. Veja abaixo como utilizar e quais campos estão disponíveis.
 
 ## Instalação: ##
 
