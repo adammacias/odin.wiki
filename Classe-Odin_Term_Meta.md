@@ -13,7 +13,7 @@ require_once get_template_directory() . '/core/classes/class-term-meta.php';
 Você deve instanciar a classe para criar o *Term Meta* da seguinte forma:
 
 ```php
-$category_meta = new Odin_Metabox(
+$category_meta = new Odin_Term_Meta(
     'category_meta', // Slug/ID do Term Meta (obrigatório)
     'category', // Slug da Taxonomia, sendo possível enviar apenas um valor ou um array com vários (opcional)
 );
@@ -320,15 +320,12 @@ if ( ! empty( $terms ) && ! is_wp_error( $terms ) ) {
 Veja exatamente como criar um metabox em seu tema (bónus campos do HTML5).
 
 ```php
-// Include the Odin_Metabox class.
-require_once get_template_directory() . '/core/classes/class-metabox.php';
+// Include the Odin_Term_Meta class.
+require_once get_template_directory() . '/core/classes/class-term-meta.php';
 
 function category_term_meta_example() {
-$category_meta = new Odin_Metabox(
-    'category_meta', // Slug/ID do Term Meta (obrigatório)
-    'category', // Slug da Taxonomia, sendo possível enviar apenas um valor ou um array com vários (opcional)
-);
-    $category_meta = new Odin_Metabox(
+
+    $category_meta = new Odin_Term_Meta(
         'category_meta', // Slug/ID do Term Meta (obrigatório)
          'category', // Slug da Taxonomia, sendo possível enviar apenas um valor ou um array com vários (opcional)
     );
