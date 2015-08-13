@@ -15,7 +15,7 @@ Você deve instanciar a classe para criar o *Term Meta* da seguinte forma:
 ```php
 $category_meta = new Odin_Term_Meta(
     'category_meta', // Slug/ID do Term Meta (obrigatório)
-    'category', // Slug da Taxonomia, sendo possível enviar apenas um valor ou um array com vários (opcional)
+    'category' // Slug da Taxonomia, sendo possível enviar apenas um valor ou um array com vários (opcional)
 );
 ```
 
