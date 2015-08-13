@@ -327,7 +327,7 @@ function category_term_meta_example() {
 
     $category_meta = new Odin_Term_Meta(
         'category_meta', // Slug/ID do Term Meta (obrigatório)
-         'category', // Slug da Taxonomia, sendo possível enviar apenas um valor ou um array com vários (opcional)
+         'category' // Slug da Taxonomia, sendo possível enviar apenas um valor ou um array com vários (opcional)
     );
 
     $category_meta->set_fields(
