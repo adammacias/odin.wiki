@@ -71,7 +71,7 @@ $odin_theme_options->set_fields(
         'adsense_top_section' => array(
             'tab'   => 'odin_adsense', // Sessão da aba odin_adsense
             'title' => __( 'Blocos Adsense Homepage', 'odin' ),
-            'options' => array(
+            'fields' => array(
                 array(
                     'id' => 'banner1',
                     'label' => __( 'Banner 1', 'odin' ),
@@ -89,7 +89,7 @@ $odin_theme_options->set_fields(
         'adsense_bottom_section' => array( // Segunda sessão para a aba odin_adsense
             'tab'   => 'odin_adsense',
             'title' => __( 'Adsense Blocks Posts', 'odin' ),
-            'options' => array(
+            'fields' => array(
                 array(
                     'id' => 'banner3',
                     'label' => __( 'Banner 1', 'odin' ),
