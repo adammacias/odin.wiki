@@ -69,6 +69,22 @@ No exemplo acima, os "supports" foram modificados para ter apenas "title", "edit
 
 São aceitos todos os argumentos da função [`register_post_type()`](http://codex.wordpress.org/Function_Reference/register_post_type#Arguments).
 
+- **Adicionando ícones para o Post Type no wp-admin:**
+
+O `set_arguments()` permite utilizar qualquer um dos argumentos disponíveis para a função `register_post_type()`. Portanto, vamos utilizar o argumento `'menu_icon'`, para definir um ícone para o novo Post Type no menu do wp-admin.
+
+Para isso, usamos uma url completa de algum ícone, ou qualquer um dos nome dos [WordPress DashIcons](https://developer.wordpress.org/resource/dashicons).
+
+```php
+$video->set_arguments(
+    array(
+        'supports' => array( 'title', 'editor', 'thumbnail' ),
+        'menu_icon' => 'dashicons-format-video'
+    )
+);
+```
+Adicionamos [este ícone](https://developer.wordpress.org/resource/dashicons/#format-video), com nome `dashicons-format-video`, para o Post Type Vídeo.
+
 ## Exemplo completo ##
 
 Exemplo de como utilizar e funcionar corretamente as traduções:
