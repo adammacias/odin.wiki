@@ -75,7 +75,7 @@ O `set_arguments()` permite utilizar qualquer um dos argumentos disponíveis par
 
 Portanto, vamos utilizar o argumento `'menu_icon'`, para definir um ícone para o novo Post Type no menu do wp-admin.
 
-Para isso, usamos uma url completa de algum ícone, ou qualquer um dos nome dos [WordPress DashIcons](https://developer.wordpress.org/resource/dashicons).
+Para isso, usamos uma url completa de algum ícone, ou qualquer um dos nomes dos [WordPress DashIcons](https://developer.wordpress.org/resource/dashicons).
 
 ```php
 $video->set_arguments(
