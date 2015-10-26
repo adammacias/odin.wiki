@@ -71,7 +71,9 @@ São aceitos todos os argumentos da função [`register_post_type()`](http://cod
 
 #### Adicionando ícones para o Post Type no wp-admin:
 
-O `set_arguments()` permite utilizar qualquer um dos argumentos disponíveis para a função `register_post_type()`. Portanto, vamos utilizar o argumento `'menu_icon'`, para definir um ícone para o novo Post Type no menu do wp-admin.
+O `set_arguments()` permite utilizar qualquer um dos argumentos disponíveis para a função `[register_post_type()](http://codex.wordpress.org/Function_Reference/register_post_type#Arguments)`.
+
+Portanto, vamos utilizar o argumento `'menu_icon'`, para definir um ícone para o novo Post Type no menu do wp-admin.
 
 Para isso, usamos uma url completa de algum ícone, ou qualquer um dos nome dos [WordPress DashIcons](https://developer.wordpress.org/resource/dashicons).
 
