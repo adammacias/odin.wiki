@@ -69,7 +69,7 @@ No exemplo acima, os "supports" foram modificados para ter apenas "title", "edit
 
 São aceitos todos os argumentos da função [`register_post_type()`](http://codex.wordpress.org/Function_Reference/register_post_type#Arguments).
 
-- **Adicionando ícones para o Post Type no wp-admin:**
+#### Adicionando ícones para o Post Type no wp-admin:
 
 O `set_arguments()` permite utilizar qualquer um dos argumentos disponíveis para a função `register_post_type()`. Portanto, vamos utilizar o argumento `'menu_icon'`, para definir um ícone para o novo Post Type no menu do wp-admin.
 
