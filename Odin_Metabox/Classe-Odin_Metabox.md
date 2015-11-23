@@ -100,7 +100,7 @@ Cria um campo input em HTML que aceita os tipos do HTML5.
 array(
     'id'          => 'your_id_name', // Obrigatório
     'label'       => __( 'Text Example', 'odin' ), // Obrigatório
-    'type'        => 'field', // Obrigatório
+    'type'        => 'input', // Obrigatório
     'default'     => 'Default text', // Opcional
     'description' => __( 'Descrition Example', 'odin' ), // Opcional
     'attributes'  => array( // Opcional (atributos para input HTML/HTML5)
