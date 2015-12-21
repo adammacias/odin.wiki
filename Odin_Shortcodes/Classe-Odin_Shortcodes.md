@@ -320,7 +320,7 @@ Também é possível utilizar os shortcodes sem o bootsrap, mas lembre-se que ne
 **Parametros:**
 * `type` define o tipo de barra, aceita os valores: `success`, `info`, `warning` e `danger`.
 * `class` permite adicionar classes na barra, por exemplo: `progress-striped` e `active`.
-* `value` define o valor em qual a barra deve estar preenchida, o padrão é `50`.
+* `value` define o valor em qual a barra deve estar preenchida em porcentagem, o padrão é `50` para 50%.
 * `max` define o valor máximo de preenchimento da barra, o padrão é `100`.
 * `min` define o valor mínimo de preenchimento da barra, o padrão é `0`.
 
