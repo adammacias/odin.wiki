@@ -101,7 +101,7 @@ Cria um campo comum de texto:
 
 ```php
 array(
-    'id'          => 'your_id_name', // Obrigatório
+    'id'          => 'text_example', // Obrigatório
     'label'       => __( 'Text Example', 'odin' ), // Obrigatório
     'type'        => 'text', // Obrigatório
     'required'    => true, // Campo obrigatório (true/false) Opcional
@@ -109,7 +109,7 @@ array(
         'placeholder' => __( 'Some text here!' )
     ),
     'default'     => 'Default text', // Opcional
-    'description' => __( 'Descrition Example', 'odin' ), // Opcional
+    'description' => __( 'Description Example', 'odin' ), // Opcional
 )
 ```
 
@@ -119,7 +119,7 @@ Cria um campo de e-mail.
 
 ```php
 array(
-    'id'          => 'your_id_name', // Obrigatório
+    'id'          => 'email_example', // Obrigatório
     'label'       => __( 'Email Example', 'odin' ), // Obrigatório
     'type'        => 'email', // Obrigatório
     'required'    => true, // Campo obrigatório (true/false) Opcional
@@ -127,7 +127,7 @@ array(
         'placeholder' => __( 'Some text here!' )
     ),
     'default'     => 'Default text', // Opcional
-    'description' => __( 'Descrition Example', 'odin' ), // Opcional
+    'description' => __( 'Description Example', 'odin' ), // Opcional
 )
 ```
 
@@ -136,7 +136,7 @@ Cria um campo de arquivo.
 
 ```php
 array(
-    'id'          => 'your_id_name', // Obrigatório
+    'id'          => 'file_example', // Obrigatório
     'label'       => __( 'File Example', 'odin' ), // Obrigatório
     'type'        => 'file', // Obrigatório
     'required'    => true, // Campo obrigatório (true/false) Opcional
@@ -144,7 +144,7 @@ array(
         'placeholder' => __( 'Some text here!' )
     ),
     'default'     => 'Default text', // Opcional
-    'description' => __( 'Descrition Example', 'odin' ), // Opcional
+    'description' => __( 'Description Example', 'odin' ), // Opcional
 )
 ```
 
@@ -154,8 +154,8 @@ Cria um campo input em HTML que aceita os tipos do HTML5.
 
 ```php
 array(
-    'id'          => 'your_id_name', // Obrigatório
-    'label'       => __( 'input Example', 'odin' ), // Obrigatório
+    'id'          => 'html5_input_example', // Obrigatório
+    'label'       => __( 'HTML5 input Example', 'odin' ), // Obrigatório
     'type'        => 'input', // Obrigatório
     'required'    => true, // Campo obrigatório (true/false) Opcional
     'attributes'  => array( // Opcional (atributos para input HTML/HTML5)
@@ -165,7 +165,7 @@ array(
         'styles'   => 'background: #444;'
     ),
     'default'     => '#ffffff', // Opcional
-    'description' => __( 'Descrition Example', 'odin' ), // Opcional
+    'description' => __( 'Description Example', 'odin' ), // Opcional
 )
 ```
 
@@ -175,7 +175,7 @@ Cria um campo de múltiplas linhas de texto.
 
 ```php
 array(
-    'id'          => 'your_id_name', // Obrigatório
+    'id'          => 'textarea_example', // Obrigatório
     'label'       => __( 'Textarea Example', 'odin' ), // Obrigatório
     'type'        => 'textarea', // Obrigatório
     'required'    => true, // Campo obrigatório (true/false) Opcional
@@ -183,7 +183,7 @@ array(
         'placeholder' => __( 'Some text here!' )
     ),
     'default'     => 'Default text', // Opcional
-    'description' => __( 'Descrition Example', 'odin' ), // Opcional
+    'description' => __( 'Description Example', 'odin' ), // Opcional
 )
 ```
 
@@ -192,13 +192,13 @@ Cria um campo de checkbox.
 
 ```php
 array(
-    'id'          => 'your_id_name', // Obrigatório
-    'label'       => __( 'Text Example', 'odin' ), // Obrigatório
+    'id'          => 'checkbox_example', // Obrigatório
+    'label'       => __( 'Checkbox Example', 'odin' ), // Obrigatório
     'type'        => 'checkbox', // Obrigatório
     'required'    => true, // Campo obrigatório (true/false) Opcional
     // 'attributes' => array(), // Opcional (atributos para input HTML/HTML5)
     'default'     => '', // Opcional (utilize 1 para deixar marcado como padrão)
-    'description' => __( 'Descrition Example', 'odin' ), // Opcional
+    'description' => __( 'Description Example', 'odin' ), // Opcional
 )
 ```
 
@@ -207,13 +207,13 @@ Cria um campo de select.
 
 ```php
 array(
-    'id'            => 'your_id_name', // Obrigatório
-    'label'         => __( 'Text Example', 'odin' ), // Obrigatório
+    'id'            => 'select_example', // Obrigatório
+    'label'         => __( 'Select Example', 'odin' ), // Obrigatório
     'type'          => 'select', // Obrigatório
     'required'    => true, // Campo obrigatório (true/false) Opcional
     // 'attributes' => array(), // Opcional (atributos para input HTML/HTML5)
     'default'       => 'three', // Opcional
-    'description'   => __( 'Descrition Example', 'odin' ), // Opcional
+    'description'   => __( 'Description Example', 'odin' ), // Opcional
     'options'       => array( // Obrigatório (adicione aque os ids e títulos)
         'one'   => 'One',
         'two'   => 'Two',
@@ -228,13 +228,13 @@ Cria um campo de radio.
 
 ```php
 array(
-    'id'          => 'your_id_name', // Obrigatório
-    'label'       => __( 'Text Example', 'odin' ), // Obrigatório
+    'id'          => 'radio_example', // Obrigatório
+    'label'       => __( 'Radio Example', 'odin' ), // Obrigatório
     'type'        => 'radio', // Obrigatório
     'required'    => true, // Campo obrigatório (true/false) Opcional
     // 'attributes' => array(), // Opcional (atributos para input HTML/HTML5)
     'default'     => 'three', // Opcional
-    'description' => __( 'Descrition Example', 'odin' ), // Opcional
+    'description' => __( 'Description Example', 'odin' ), // Opcional
     'options'     => array( // Obrigatório (adicione aque os ids e títulos)
         'one'   => 'One',
         'two'   => 'Two',
