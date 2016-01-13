@@ -163,7 +163,7 @@ array(
         'required' => 'required',
         'class'    => 'regular-text',
         'styles'   => 'background: #444;'
-    )
+    ),
     'default'     => '#ffffff', // Opcional
     'description' => __( 'Descrition Example', 'odin' ), // Opcional
 )
