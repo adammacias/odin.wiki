@@ -122,7 +122,7 @@ array(
     'label'       => __( 'Text Example', 'odin' ), // Obrigatório
     'type'        => 'checkbox', // Obrigatório
     // 'attributes' => array(), // Opcional (atributos para input HTML/HTML5)
-    'default'     => '', // Opcional (utilize 1 para deixar marcado como padrão)
+    'default'     => 'no', // Opcional (utilize 'yes' para deixar marcado como padrão)
     'description' => __( 'Descrition Example', 'odin' ), // Opcional
 )
 ```
@@ -459,7 +459,7 @@ function video_metabox_example() {
                 'label'       => __( 'Test Checkbox', 'odin' ), // Required
                 'type'        => 'checkbox', // Required
                 // 'attributes' => array(), // Optional (html input elements)
-                // 'default'    => '', // Optional (1 for checked)
+                // 'default'    => 'no', // Optional ('yes' for checked)
                 'description' => __( 'Checkbox field description', 'odin' ), // Optional
             ),
             // Select field.
