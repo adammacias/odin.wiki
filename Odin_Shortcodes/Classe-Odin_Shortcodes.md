@@ -38,7 +38,7 @@ Também é possível utilizar os shortcodes sem o bootsrap, mas lembre-se que ne
 ```
 
 **Parametros:**
-* type` tipo do grupo, aceita os valores: `group` e `vertical`.
+* `type` tipo do grupo, aceita os valores: `group` e `vertical`.
 * `size` define o tamanho dos botões, aceita os valores: `lg`, `sm` e `xs`.
 * `justified` faz com que o tamanho dos botões ocupem toda a área na horizontal, é booleano, aceita `true`.
 
