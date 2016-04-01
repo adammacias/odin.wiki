@@ -13,7 +13,7 @@ Aqui esta a documentação do core/framework do Odin.
 * [Opções para termos](https://github.com/wpbrasil/odin/wiki/Classe-Odin_Term_Meta)
 * [Opções para o Tema](https://github.com/wpbrasil/odin/wiki/Classe-Odin_Theme_Options)
 * [Shortcodes integrados](https://github.com/wpbrasil/odin/wiki/Classe-Odin_Shortcodes)
-* [Usando Grunt.JS](https://github.com/wpbrasil/odin/wiki/Usando-o-GruntJS)
-* [Usando SASS e Compass](https://github.com/wpbrasil/odin/wiki/Usando-SASS-e-Compass)
+* [Usando Grunt](https://github.com/wpbrasil/odin/wiki/Usando-o-GruntJS)
+* [Usando Sass](https://github.com/wpbrasil/odin/wiki/Usando-SASS-e-Compass)
 * [Personalizando o Admin](https://github.com/wpbrasil/odin/wiki/Customizando-o-Admin)
 
