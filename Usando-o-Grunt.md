@@ -2,42 +2,36 @@
 
 
 
-## O que é GruntJS?
+## O que é Grunt?
 
-Gruntjs é um automatizador de tarefas. No Odin você pode utilizá-lo para fazer deploy do seu site, minificar imagens, compilar CSS e etc.
+Grunt é um automatizador de tarefas. No Odin você pode utilizá-lo para fazer deploy do seu site, minificar imagens, compilar Sass, dentre outras tarefas.
 
-Caso você queira conhecer um pouco mais sobre o Grunt, veja este artigo da [Volts](http://www.voltsdigital.com.br/labs/gruntjs-por-onde-comecar/)
-
-
+Caso você queira conhecer um pouco mais sobre o Grunt, veja este artigo da [Volts](http://www.voltsdigital.com.br/labs/gruntjs-por-onde-comecar/), ou veja o [site do projeto](http://gruntjs.com/) 
 
 ### Instalando o Node
 
-Antes de Iniciar o Grunt é necessário ter o [Nodejs](http://nodejs.org/) instalado. Baixe o programa e instale em seu computador.
+Antes de Iniciar o Grunt é necessário ter o [Node.js](http://nodejs.org/) instalado. Baixe o programa e instale-o em seu computador.
 
 ### Instalando o Grunt
 ****
 
-1. Instale `grunt-cli` globalmente com `npm install -g grunt-cli`.
-2. Navegue até o diretorio `wp-content/themes/odin-master/src`, e execute `npm install`. Esse comando irá instalar todas as dependências para rodar o Grunt com o Odin.
+1. Instale `grunt-cli` globalmente (disponível a partir de todos os diretórios de seu sistema operacional) com `npm install -g grunt-cli`.
+2. Navegue até o diretório `wp-content/themes/odin-master/src`, e execute `npm install`. Esse comando irá instalar todas as dependências definidas no arquivo package.json, possibilitando a execução das tarefas do Grunt definidas no Odin.
 
-Perceba que foi instalado o grunt-cli e não o grunt. Isso permite que você tenha versões diferentes do Grunt rodando para vários projetos sem maiores problemas.
-
+Observe que foi instalado o grunt-cli e não o grunt. Isso permite que você tenha versões diferentes do Grunt rodando para vários projetos sem maiores problemas.
 
 ### Comandos disponíveis
 ***
 
-
 ### Compilando CSS e JS - `grunt`
-O comando `grunt` vai compilar todos os arquivos SASS fazer o lint dos scritps, concatenar e minificar os mesmos.
+O comando `grunt` vai compilar todos os arquivos Sass fazer o lint dos scritps, concatenar e minificar os mesmos.
 
 
 #### Acompanhando as mudanças - `grunt w`
-`grunt w` ficará observando os arquivos do SASS, e as tarefas do JShint e Ugilfy. Caso alguma alteração seja feita ela será recompiada automaticamente.
-
+`grunt w` ficará observando os arquivos do Sass, e as tarefas do JShint e Ugilfy. Caso alguma alteração seja feita ela será recompilada automaticamente.
 
 #### Minificando Imagens - `grunt o`
 `grunt o` vai minificar todos os arquivos .JPG, .PNG e .GIF do tema.
-
 
 #### Fazendo deploy via FTP - `grunt f`
 `grunt f` vai subir os arquivos do Odin via ftp para o seu servidor, mas para isso é necessário configurar os dados no arquivo `Gruntfile.js` e `.ftppass`.
