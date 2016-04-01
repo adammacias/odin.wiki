@@ -11,23 +11,31 @@ Após concluir a instalação para compilar o Sass, navegue até a pasta `/src/`
 
 Utilize os comandos em seu terminal, a partir do diretório `/src/`.
 
-Com o Grunt, os pacotes e o Sass instalados, você pode rodar `grunt sass` para compilar os seus arquivos Sass imediatamente. Se você quiser manter os seus arquivos compilando continuamente a cada salvamento, você pode rodar `grunt watch`.
+### grunt sass ##
+
+Com o Grunt, os pacotes e o Sass instalados, você pode rodar `grunt sass` para compilar os seus arquivos Sass imediatamente. 
+
+### grunt watch ###
+
+Se você quiser manter os seus arquivos compilando continuamente a cada salvamento, você pode rodar `grunt watch`.
+
+### grunt watch:sass ###
 
 `grunt watch`irá executar diversas tarefas, não apenas a compilação do Sass em CSS. Caso você queira restringir o watch para a tarefa de compilação do Sass, utilize `grunt watch:sass`.
 
-### Opções ###
+## Opções ##
 
-## Style ##
+### Style ###
 
 Por padrão o estilo de compressão é `compressed` que irá gerar o seu CSS comprimido. Para alterar isso, é possível modificar o parâmetro da tarefa `sass` no Gruntfile.js.
 
 [Mais sobre os parâmetros permitidos em style](https://github.com/gruntjs/grunt-contrib-sass#style)
 
-## Compass ##
+### Compass ###
 
 Caso você queira utilizar o Compass, é preciso adicionar a opção `compass: true` nas `options`da tarefa `sass` no Gruntfile.js.
 
-## Mais opções ##
+### Mais opções ###
 
 Para mais opções e informações, veja o projeto do [grunt-contrib-sass](https://github.com/gruntjs/grunt-contrib-sass).
 
