@@ -4,18 +4,18 @@ O Odin utiliza o automatizador de tarefas [Gulp](http://gulpjs.com) para compila
 
 Para fazer o uso do [Gulp](http://gulpjs.com) é necessário ter instalado em seu computador:
 
-1. **[Node.js](https://nodejs.org/en)**. Instale-o em seu computador.
-2. **[Gulp](http://gulpjs.com)**. Instale-o globalmente com o comando `$ npm install -g gulp-cli`. _(Responsável por executar tarefas gulp)_
-3. **[Browser-sync](https://www.browsersync.io)**. Instale-o globalmente com o comando `$ npm install -g browser-sync`. _(Responsável por fazer live reload)_
-4. **Dependências**. Navegue até o diretório raiz do projeto e instale-os com o comando `$ npm install`. _(Esse comando irá instalar todas as dependências definidas no arquivo [package.json](https://github.com/wpbrasil/odin/blob/master/packages.json).)_
+1. **[Node.js](https://nodejs.org/en)**. Baixe e instale-o.
+2. **[Gulp](http://gulpjs.com)**. Instale-o globalmente `$ npm install -g gulp-cli`. _(Responsável por executar tarefas gulp)_
+3. **[Browser-sync](https://www.browsersync.io)**. Instale-o globalmente `$ npm install -g browser-sync`. _(Responsável por fazer live reload)_
+4. **Dependências local**. Acesse o diretório raiz e instale-os `$ npm install`. _(Dependências definidas no arquivo [package.json](https://github.com/wpbrasil/odin/blob/master/packages.json).)_
 
 
 ## Comandos disponíveis
 
 | Comando          | Descrição                                                                        |
 | ---              | ---                                                                              |
-| `$ gulp`         | Compila todos os arquivos e inicia _serve_ de desenvolvimento com _live reload_. |
-| `$ gulp compile` | Compila todos os arquivos. `src/*` para `assets/`                                |
+| `$ gulp`         | Compila todos os arquivos. `src/*` para `assets/`                                |
+| `$ gulp serve`   | Compila todos os arquivos e inicia _serve_ de desenvolvimento com _live reload_. |
 | `$ gulp docs`    | Gera documentação em HTML. `src/docs` para `assets/docs`.                        |
 | `$ gulp scripts` | Compila com validação arquivos de scripts JS. `src/js` para `assets/js`          |
 | `$ gulp styles`  | Compila arquivos SASS/SCSS para CSS `src/scss` para `assets/css`                 |
