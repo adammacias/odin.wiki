@@ -12,15 +12,15 @@ Para fazer o uso do [Gulp](http://gulpjs.com) é necessário ter instalado em se
 
 ## Comandos disponíveis
 
-| Comando          | Descrição                                                                                                     |
-| ---              | ---                                                                                                           |
-| `$ gulp`         | Compila todos os arquivos. `src/*` para `assets/`                                                             |
-| `$ gulp serve`   | Compila todos os arquivos e inicia _serve_ de desenvolvimento com [Browser-sync](https://www.browsersync.io). |
-| `$ gulp docs`    | Gera documentação em HTML. `src/docs` para `assets/docs`.                                                     |
-| `$ gulp scripts` | Valida e compila arquivos JS. `src/js` para `assets/js`                                                       |
-| `$ gulp styles`  | Compila arquivos SASS/SCSS para CSS `src/scss` para `assets/css`                                              |
-| `$ gulp images`  | Otimiza arquivos imagens JPG, PNG e GIF. `src/img` para `assets/img`                                          |
-| `$ gulp fonts`   | Compila arquivos fonts. `src/fonts` para `assets/fonts`.                                                      |
+| Comando          | Descrição                                                                                  |
+| ---              | ---                                                                                        |
+| `$ gulp`         | Compila todos os arquivos. `src/*` para `assets/`                                          |
+| `$ gulp serve`   | Compila todos os arquivos e inicia _serve_ com [Browser-sync](https://www.browsersync.io). |
+| `$ gulp docs`    | Gera documentação em HTML. `src/docs` para `assets/docs`.                                  |
+| `$ gulp scripts` | Valida e compila arquivos JS. `src/js` para `assets/js`                                    |
+| `$ gulp styles`  | Compila arquivos SASS/SCSS para CSS `src/scss` para `assets/css`                           |
+| `$ gulp images`  | Otimiza arquivos imagens JPG, PNG e GIF. `src/img` para `assets/img`                       |
+| `$ gulp fonts`   | Compila arquivos fonts. `src/fonts` para `assets/fonts`.                                   |
 
 
 ## Links
