@@ -6,8 +6,7 @@ Para fazer o uso do [Gulp](http://gulpjs.com) é necessário ter instalado em se
 
 1. **[Node.js](https://nodejs.org/en)**. Baixe e instale-o.
 2. **[Gulp](http://gulpjs.com)**. Instale-o globalmente `$ npm install -g gulp-cli`. _(Responsável por executar tarefas gulp)_
-3. **[Browser-sync](https://www.browsersync.io)**. Instale-o globalmente `$ npm install -g browser-sync`. _(Responsável por fazer live reload)_
-4. **Dependências local**. Acesse o diretório raiz e instale-os `$ npm install`. _(Dependências definidas no arquivo [package.json](https://github.com/wpbrasil/odin/blob/master/packages.json).)_
+3. **Dependências local**. Acesse o diretório raiz e instale-os `$ npm install`. _(Dependências definidas no arquivo [package.json](https://github.com/wpbrasil/odin/blob/master/packages.json).)_
 
 
 ## Comandos disponíveis
