@@ -5,8 +5,8 @@ O Odin utiliza o automatizador de tarefas [Gulp](http://gulpjs.com) para compila
 Para fazer o uso do [Gulp](http://gulpjs.com) é necessário ter instalado em seu computador:
 
 1. **[Node.js](https://nodejs.org/en)**. Baixe e instale-o.
-2. **[Gulp](http://gulpjs.com)**. Instale-o globalmente `$ npm install -g gulp-cli`. _(Responsável por executar comandos gulp via terminal)_
-3. **[Bower](https://bower.io)**. Instale-o globalmente `$ npm install -g bower`. _(Responsável por executar comandos bower via terminal)_
+2. **[Gulp](http://gulpjs.com)**. Instale-o globalmente `$ npm install -g gulp-cli`. _(Responsável por executar comandos gulp)_
+3. **[Bower](https://bower.io)**. Instale-o globalmente `$ npm install -g bower`. _(Responsável por executar comandos bower)_
 4. **Dependências local**. Acesse o diretório raiz e instale-os `$ npm install`. _(Dependências definidas no arquivo [package.json](https://github.com/wpbrasil/odin/blob/master/packages.json).)_
 
 
